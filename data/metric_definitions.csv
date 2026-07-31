@@ -1,0 +1,15 @@
+metric_name,definition,owner,refresh,quality_rule
+Stage completion rate,Completed events divided by total events for the stage,Journey Analytics,Daily,completed is 0 or 1
+Escalation rate,Escalated cases divided by opened service cases,Service Operations,Daily,case_id unique
+Median resolution time,Median hours from case open to resolution,Service Operations,Daily,resolution_hours nonnegative
+Segment conversion gap,Difference between highest and lowest segment completion,Journey Analytics,Weekly,segment present
+Governed supporting metric 5,Documented supporting measure,Data Governance,Weekly,source registered
+Governed supporting metric 6,Documented supporting measure,Data Governance,Weekly,source registered
+Governed supporting metric 7,Documented supporting measure,Data Governance,Weekly,source registered
+Governed supporting metric 8,Documented supporting measure,Data Governance,Weekly,source registered
+Governed supporting metric 9,Documented supporting measure,Data Governance,Weekly,source registered
+Governed supporting metric 10,Documented supporting measure,Data Governance,Weekly,source registered
+Governed supporting metric 11,Documented supporting measure,Data Governance,Weekly,source registered
+Governed supporting metric 12,Documented supporting measure,Data Governance,Weekly,source registered
+Governed supporting metric 13,Documented supporting measure,Data Governance,Weekly,source registered
+Governed supporting metric 14,Documented supporting measure,Data Governance,Weekly,source registered

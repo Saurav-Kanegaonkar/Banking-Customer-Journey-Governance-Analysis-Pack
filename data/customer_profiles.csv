@@ -1,0 +1,1501 @@
+customer_id,segment,tenure_months,primary_channel,region,risk_band
+C00001,Relationship-led,14,Contact center,Northeast,Moderate
+C00002,Value seeker,25,Branch,Midwest,Elevated
+C00003,Branch-assisted,36,Web,West,Low
+C00004,Digital-first,47,Mobile,South,Moderate
+C00005,Relationship-led,58,Contact center,Northeast,Elevated
+C00006,Value seeker,69,Branch,Midwest,Low
+C00007,Branch-assisted,80,Web,West,Moderate
+C00008,Digital-first,7,Mobile,South,Elevated
+C00009,Relationship-led,18,Contact center,Northeast,Low
+C00010,Value seeker,29,Branch,Midwest,Moderate
+C00011,Branch-assisted,40,Web,West,Elevated
+C00012,Digital-first,51,Mobile,South,Low
+C00013,Relationship-led,62,Contact center,Northeast,Moderate
+C00014,Value seeker,73,Branch,Midwest,Elevated
+C00015,Branch-assisted,84,Web,West,Low
+C00016,Digital-first,11,Mobile,South,Moderate
+C00017,Relationship-led,22,Contact center,Northeast,Elevated
+C00018,Value seeker,33,Branch,Midwest,Low
+C00019,Branch-assisted,44,Web,West,Moderate
+C00020,Digital-first,55,Mobile,South,Elevated
+C00021,Relationship-led,66,Contact center,Northeast,Low
+C00022,Value seeker,77,Branch,Midwest,Moderate
+C00023,Branch-assisted,4,Web,West,Elevated
+C00024,Digital-first,15,Mobile,South,Low
+C00025,Relationship-led,26,Contact center,Northeast,Moderate
+C00026,Value seeker,37,Branch,Midwest,Elevated
+C00027,Branch-assisted,48,Web,West,Low
+C00028,Digital-first,59,Mobile,South,Moderate
+C00029,Relationship-led,70,Contact center,Northeast,Elevated
+C00030,Value seeker,81,Branch,Midwest,Low
+C00031,Branch-assisted,8,Web,West,Moderate
+C00032,Digital-first,19,Mobile,South,Elevated
+C00033,Relationship-led,30,Contact center,Northeast,Low
+C00034,Value seeker,41,Branch,Midwest,Moderate
+C00035,Branch-assisted,52,Web,West,Elevated
+C00036,Digital-first,63,Mobile,South,Low
+C00037,Relationship-led,74,Contact center,Northeast,Moderate
+C00038,Value seeker,85,Branch,Midwest,Elevated
+C00039,Branch-assisted,12,Web,West,Low
+C00040,Digital-first,23,Mobile,South,Moderate
+C00041,Relationship-led,34,Contact center,Northeast,Elevated
+C00042,Value seeker,45,Branch,Midwest,Low
+C00043,Branch-assisted,56,Web,West,Moderate
+C00044,Digital-first,67,Mobile,South,Elevated
+C00045,Relationship-led,78,Contact center,Northeast,Low
+C00046,Value seeker,5,Branch,Midwest,Moderate
+C00047,Branch-assisted,16,Web,West,Elevated
+C00048,Digital-first,27,Mobile,South,Low
+C00049,Relationship-led,38,Contact center,Northeast,Moderate
+C00050,Value seeker,49,Branch,Midwest,Elevated
+C00051,Branch-assisted,60,Web,West,Low
+C00052,Digital-first,71,Mobile,South,Moderate
+C00053,Relationship-led,82,Contact center,Northeast,Elevated
+C00054,Value seeker,9,Branch,Midwest,Low
+C00055,Branch-assisted,20,Web,West,Moderate
+C00056,Digital-first,31,Mobile,South,Elevated
+C00057,Relationship-led,42,Contact center,Northeast,Low
+C00058,Value seeker,53,Branch,Midwest,Moderate
+C00059,Branch-assisted,64,Web,West,Elevated
+C00060,Digital-first,75,Mobile,South,Low
+C00061,Relationship-led,86,Contact center,Northeast,Moderate
+C00062,Value seeker,13,Branch,Midwest,Elevated
+C00063,Branch-assisted,24,Web,West,Low
+C00064,Digital-first,35,Mobile,South,Moderate
+C00065,Relationship-led,46,Contact center,Northeast,Elevated
+C00066,Value seeker,57,Branch,Midwest,Low
+C00067,Branch-assisted,68,Web,West,Moderate
+C00068,Digital-first,79,Mobile,South,Elevated
+C00069,Relationship-led,6,Contact center,Northeast,Low
+C00070,Value seeker,17,Branch,Midwest,Moderate
+C00071,Branch-assisted,28,Web,West,Elevated
+C00072,Digital-first,39,Mobile,South,Low
+C00073,Relationship-led,50,Contact center,Northeast,Moderate
+C00074,Value seeker,61,Branch,Midwest,Elevated
+C00075,Branch-assisted,72,Web,West,Low
+C00076,Digital-first,83,Mobile,South,Moderate
+C00077,Relationship-led,10,Contact center,Northeast,Elevated
+C00078,Value seeker,21,Branch,Midwest,Low
+C00079,Branch-assisted,32,Web,West,Moderate
+C00080,Digital-first,43,Mobile,South,Elevated
+C00081,Relationship-led,54,Contact center,Northeast,Low
+C00082,Value seeker,65,Branch,Midwest,Moderate
+C00083,Branch-assisted,76,Web,West,Elevated
+C00084,Digital-first,3,Mobile,South,Low
+C00085,Relationship-led,14,Contact center,Northeast,Moderate
+C00086,Value seeker,25,Branch,Midwest,Elevated
+C00087,Branch-assisted,36,Web,West,Low
+C00088,Digital-first,47,Mobile,South,Moderate
+C00089,Relationship-led,58,Contact center,Northeast,Elevated
+C00090,Value seeker,69,Branch,Midwest,Low
+C00091,Branch-assisted,80,Web,West,Moderate
+C00092,Digital-first,7,Mobile,South,Elevated
+C00093,Relationship-led,18,Contact center,Northeast,Low
+C00094,Value seeker,29,Branch,Midwest,Moderate
+C00095,Branch-assisted,40,Web,West,Elevated
+C00096,Digital-first,51,Mobile,South,Low
+C00097,Relationship-led,62,Contact center,Northeast,Moderate
+C00098,Value seeker,73,Branch,Midwest,Elevated
+C00099,Branch-assisted,84,Web,West,Low
+C00100,Digital-first,11,Mobile,South,Moderate
+C00101,Relationship-led,22,Contact center,Northeast,Elevated
+C00102,Value seeker,33,Branch,Midwest,Low
+C00103,Branch-assisted,44,Web,West,Moderate
+C00104,Digital-first,55,Mobile,South,Elevated
+C00105,Relationship-led,66,Contact center,Northeast,Low
+C00106,Value seeker,77,Branch,Midwest,Moderate
+C00107,Branch-assisted,4,Web,West,Elevated
+C00108,Digital-first,15,Mobile,South,Low
+C00109,Relationship-led,26,Contact center,Northeast,Moderate
+C00110,Value seeker,37,Branch,Midwest,Elevated
+C00111,Branch-assisted,48,Web,West,Low
+C00112,Digital-first,59,Mobile,South,Moderate
+C00113,Relationship-led,70,Contact center,Northeast,Elevated
+C00114,Value seeker,81,Branch,Midwest,Low
+C00115,Branch-assisted,8,Web,West,Moderate
+C00116,Digital-first,19,Mobile,South,Elevated
+C00117,Relationship-led,30,Contact center,Northeast,Low
+C00118,Value seeker,41,Branch,Midwest,Moderate
+C00119,Branch-assisted,52,Web,West,Elevated
+C00120,Digital-first,63,Mobile,South,Low
+C00121,Relationship-led,74,Contact center,Northeast,Moderate
+C00122,Value seeker,85,Branch,Midwest,Elevated
+C00123,Branch-assisted,12,Web,West,Low
+C00124,Digital-first,23,Mobile,South,Moderate
+C00125,Relationship-led,34,Contact center,Northeast,Elevated
+C00126,Value seeker,45,Branch,Midwest,Low
+C00127,Branch-assisted,56,Web,West,Moderate
+C00128,Digital-first,67,Mobile,South,Elevated
+C00129,Relationship-led,78,Contact center,Northeast,Low
+C00130,Value seeker,5,Branch,Midwest,Moderate
+C00131,Branch-assisted,16,Web,West,Elevated
+C00132,Digital-first,27,Mobile,South,Low
+C00133,Relationship-led,38,Contact center,Northeast,Moderate
+C00134,Value seeker,49,Branch,Midwest,Elevated
+C00135,Branch-assisted,60,Web,West,Low
+C00136,Digital-first,71,Mobile,South,Moderate
+C00137,Relationship-led,82,Contact center,Northeast,Elevated
+C00138,Value seeker,9,Branch,Midwest,Low
+C00139,Branch-assisted,20,Web,West,Moderate
+C00140,Digital-first,31,Mobile,South,Elevated
+C00141,Relationship-led,42,Contact center,Northeast,Low
+C00142,Value seeker,53,Branch,Midwest,Moderate
+C00143,Branch-assisted,64,Web,West,Elevated
+C00144,Digital-first,75,Mobile,South,Low
+C00145,Relationship-led,86,Contact center,Northeast,Moderate
+C00146,Value seeker,13,Branch,Midwest,Elevated
+C00147,Branch-assisted,24,Web,West,Low
+C00148,Digital-first,35,Mobile,South,Moderate
+C00149,Relationship-led,46,Contact center,Northeast,Elevated
+C00150,Value seeker,57,Branch,Midwest,Low
+C00151,Branch-assisted,68,Web,West,Moderate
+C00152,Digital-first,79,Mobile,South,Elevated
+C00153,Relationship-led,6,Contact center,Northeast,Low
+C00154,Value seeker,17,Branch,Midwest,Moderate
+C00155,Branch-assisted,28,Web,West,Elevated
+C00156,Digital-first,39,Mobile,South,Low
+C00157,Relationship-led,50,Contact center,Northeast,Moderate
+C00158,Value seeker,61,Branch,Midwest,Elevated
+C00159,Branch-assisted,72,Web,West,Low
+C00160,Digital-first,83,Mobile,South,Moderate
+C00161,Relationship-led,10,Contact center,Northeast,Elevated
+C00162,Value seeker,21,Branch,Midwest,Low
+C00163,Branch-assisted,32,Web,West,Moderate
+C00164,Digital-first,43,Mobile,South,Elevated
+C00165,Relationship-led,54,Contact center,Northeast,Low
+C00166,Value seeker,65,Branch,Midwest,Moderate
+C00167,Branch-assisted,76,Web,West,Elevated
+C00168,Digital-first,3,Mobile,South,Low
+C00169,Relationship-led,14,Contact center,Northeast,Moderate
+C00170,Value seeker,25,Branch,Midwest,Elevated
+C00171,Branch-assisted,36,Web,West,Low
+C00172,Digital-first,47,Mobile,South,Moderate
+C00173,Relationship-led,58,Contact center,Northeast,Elevated
+C00174,Value seeker,69,Branch,Midwest,Low
+C00175,Branch-assisted,80,Web,West,Moderate
+C00176,Digital-first,7,Mobile,South,Elevated
+C00177,Relationship-led,18,Contact center,Northeast,Low
+C00178,Value seeker,29,Branch,Midwest,Moderate
+C00179,Branch-assisted,40,Web,West,Elevated
+C00180,Digital-first,51,Mobile,South,Low
+C00181,Relationship-led,62,Contact center,Northeast,Moderate
+C00182,Value seeker,73,Branch,Midwest,Elevated
+C00183,Branch-assisted,84,Web,West,Low
+C00184,Digital-first,11,Mobile,South,Moderate
+C00185,Relationship-led,22,Contact center,Northeast,Elevated
+C00186,Value seeker,33,Branch,Midwest,Low
+C00187,Branch-assisted,44,Web,West,Moderate
+C00188,Digital-first,55,Mobile,South,Elevated
+C00189,Relationship-led,66,Contact center,Northeast,Low
+C00190,Value seeker,77,Branch,Midwest,Moderate
+C00191,Branch-assisted,4,Web,West,Elevated
+C00192,Digital-first,15,Mobile,South,Low
+C00193,Relationship-led,26,Contact center,Northeast,Moderate
+C00194,Value seeker,37,Branch,Midwest,Elevated
+C00195,Branch-assisted,48,Web,West,Low
+C00196,Digital-first,59,Mobile,South,Moderate
+C00197,Relationship-led,70,Contact center,Northeast,Elevated
+C00198,Value seeker,81,Branch,Midwest,Low
+C00199,Branch-assisted,8,Web,West,Moderate
+C00200,Digital-first,19,Mobile,South,Elevated
+C00201,Relationship-led,30,Contact center,Northeast,Low
+C00202,Value seeker,41,Branch,Midwest,Moderate
+C00203,Branch-assisted,52,Web,West,Elevated
+C00204,Digital-first,63,Mobile,South,Low
+C00205,Relationship-led,74,Contact center,Northeast,Moderate
+C00206,Value seeker,85,Branch,Midwest,Elevated
+C00207,Branch-assisted,12,Web,West,Low
+C00208,Digital-first,23,Mobile,South,Moderate
+C00209,Relationship-led,34,Contact center,Northeast,Elevated
+C00210,Value seeker,45,Branch,Midwest,Low
+C00211,Branch-assisted,56,Web,West,Moderate
+C00212,Digital-first,67,Mobile,South,Elevated
+C00213,Relationship-led,78,Contact center,Northeast,Low
+C00214,Value seeker,5,Branch,Midwest,Moderate
+C00215,Branch-assisted,16,Web,West,Elevated
+C00216,Digital-first,27,Mobile,South,Low
+C00217,Relationship-led,38,Contact center,Northeast,Moderate
+C00218,Value seeker,49,Branch,Midwest,Elevated
+C00219,Branch-assisted,60,Web,West,Low
+C00220,Digital-first,71,Mobile,South,Moderate
+C00221,Relationship-led,82,Contact center,Northeast,Elevated
+C00222,Value seeker,9,Branch,Midwest,Low
+C00223,Branch-assisted,20,Web,West,Moderate
+C00224,Digital-first,31,Mobile,South,Elevated
+C00225,Relationship-led,42,Contact center,Northeast,Low
+C00226,Value seeker,53,Branch,Midwest,Moderate
+C00227,Branch-assisted,64,Web,West,Elevated
+C00228,Digital-first,75,Mobile,South,Low
+C00229,Relationship-led,86,Contact center,Northeast,Moderate
+C00230,Value seeker,13,Branch,Midwest,Elevated
+C00231,Branch-assisted,24,Web,West,Low
+C00232,Digital-first,35,Mobile,South,Moderate
+C00233,Relationship-led,46,Contact center,Northeast,Elevated
+C00234,Value seeker,57,Branch,Midwest,Low
+C00235,Branch-assisted,68,Web,West,Moderate
+C00236,Digital-first,79,Mobile,South,Elevated
+C00237,Relationship-led,6,Contact center,Northeast,Low
+C00238,Value seeker,17,Branch,Midwest,Moderate
+C00239,Branch-assisted,28,Web,West,Elevated
+C00240,Digital-first,39,Mobile,South,Low
+C00241,Relationship-led,50,Contact center,Northeast,Moderate
+C00242,Value seeker,61,Branch,Midwest,Elevated
+C00243,Branch-assisted,72,Web,West,Low
+C00244,Digital-first,83,Mobile,South,Moderate
+C00245,Relationship-led,10,Contact center,Northeast,Elevated
+C00246,Value seeker,21,Branch,Midwest,Low
+C00247,Branch-assisted,32,Web,West,Moderate
+C00248,Digital-first,43,Mobile,South,Elevated
+C00249,Relationship-led,54,Contact center,Northeast,Low
+C00250,Value seeker,65,Branch,Midwest,Moderate
+C00251,Branch-assisted,76,Web,West,Elevated
+C00252,Digital-first,3,Mobile,South,Low
+C00253,Relationship-led,14,Contact center,Northeast,Moderate
+C00254,Value seeker,25,Branch,Midwest,Elevated
+C00255,Branch-assisted,36,Web,West,Low
+C00256,Digital-first,47,Mobile,South,Moderate
+C00257,Relationship-led,58,Contact center,Northeast,Elevated
+C00258,Value seeker,69,Branch,Midwest,Low
+C00259,Branch-assisted,80,Web,West,Moderate
+C00260,Digital-first,7,Mobile,South,Elevated
+C00261,Relationship-led,18,Contact center,Northeast,Low
+C00262,Value seeker,29,Branch,Midwest,Moderate
+C00263,Branch-assisted,40,Web,West,Elevated
+C00264,Digital-first,51,Mobile,South,Low
+C00265,Relationship-led,62,Contact center,Northeast,Moderate
+C00266,Value seeker,73,Branch,Midwest,Elevated
+C00267,Branch-assisted,84,Web,West,Low
+C00268,Digital-first,11,Mobile,South,Moderate
+C00269,Relationship-led,22,Contact center,Northeast,Elevated
+C00270,Value seeker,33,Branch,Midwest,Low
+C00271,Branch-assisted,44,Web,West,Moderate
+C00272,Digital-first,55,Mobile,South,Elevated
+C00273,Relationship-led,66,Contact center,Northeast,Low
+C00274,Value seeker,77,Branch,Midwest,Moderate
+C00275,Branch-assisted,4,Web,West,Elevated
+C00276,Digital-first,15,Mobile,South,Low
+C00277,Relationship-led,26,Contact center,Northeast,Moderate
+C00278,Value seeker,37,Branch,Midwest,Elevated
+C00279,Branch-assisted,48,Web,West,Low
+C00280,Digital-first,59,Mobile,South,Moderate
+C00281,Relationship-led,70,Contact center,Northeast,Elevated
+C00282,Value seeker,81,Branch,Midwest,Low
+C00283,Branch-assisted,8,Web,West,Moderate
+C00284,Digital-first,19,Mobile,South,Elevated
+C00285,Relationship-led,30,Contact center,Northeast,Low
+C00286,Value seeker,41,Branch,Midwest,Moderate
+C00287,Branch-assisted,52,Web,West,Elevated
+C00288,Digital-first,63,Mobile,South,Low
+C00289,Relationship-led,74,Contact center,Northeast,Moderate
+C00290,Value seeker,85,Branch,Midwest,Elevated
+C00291,Branch-assisted,12,Web,West,Low
+C00292,Digital-first,23,Mobile,South,Moderate
+C00293,Relationship-led,34,Contact center,Northeast,Elevated
+C00294,Value seeker,45,Branch,Midwest,Low
+C00295,Branch-assisted,56,Web,West,Moderate
+C00296,Digital-first,67,Mobile,South,Elevated
+C00297,Relationship-led,78,Contact center,Northeast,Low
+C00298,Value seeker,5,Branch,Midwest,Moderate
+C00299,Branch-assisted,16,Web,West,Elevated
+C00300,Digital-first,27,Mobile,South,Low
+C00301,Relationship-led,38,Contact center,Northeast,Moderate
+C00302,Value seeker,49,Branch,Midwest,Elevated
+C00303,Branch-assisted,60,Web,West,Low
+C00304,Digital-first,71,Mobile,South,Moderate
+C00305,Relationship-led,82,Contact center,Northeast,Elevated
+C00306,Value seeker,9,Branch,Midwest,Low
+C00307,Branch-assisted,20,Web,West,Moderate
+C00308,Digital-first,31,Mobile,South,Elevated
+C00309,Relationship-led,42,Contact center,Northeast,Low
+C00310,Value seeker,53,Branch,Midwest,Moderate
+C00311,Branch-assisted,64,Web,West,Elevated
+C00312,Digital-first,75,Mobile,South,Low
+C00313,Relationship-led,86,Contact center,Northeast,Moderate
+C00314,Value seeker,13,Branch,Midwest,Elevated
+C00315,Branch-assisted,24,Web,West,Low
+C00316,Digital-first,35,Mobile,South,Moderate
+C00317,Relationship-led,46,Contact center,Northeast,Elevated
+C00318,Value seeker,57,Branch,Midwest,Low
+C00319,Branch-assisted,68,Web,West,Moderate
+C00320,Digital-first,79,Mobile,South,Elevated
+C00321,Relationship-led,6,Contact center,Northeast,Low
+C00322,Value seeker,17,Branch,Midwest,Moderate
+C00323,Branch-assisted,28,Web,West,Elevated
+C00324,Digital-first,39,Mobile,South,Low
+C00325,Relationship-led,50,Contact center,Northeast,Moderate
+C00326,Value seeker,61,Branch,Midwest,Elevated
+C00327,Branch-assisted,72,Web,West,Low
+C00328,Digital-first,83,Mobile,South,Moderate
+C00329,Relationship-led,10,Contact center,Northeast,Elevated
+C00330,Value seeker,21,Branch,Midwest,Low
+C00331,Branch-assisted,32,Web,West,Moderate
+C00332,Digital-first,43,Mobile,South,Elevated
+C00333,Relationship-led,54,Contact center,Northeast,Low
+C00334,Value seeker,65,Branch,Midwest,Moderate
+C00335,Branch-assisted,76,Web,West,Elevated
+C00336,Digital-first,3,Mobile,South,Low
+C00337,Relationship-led,14,Contact center,Northeast,Moderate
+C00338,Value seeker,25,Branch,Midwest,Elevated
+C00339,Branch-assisted,36,Web,West,Low
+C00340,Digital-first,47,Mobile,South,Moderate
+C00341,Relationship-led,58,Contact center,Northeast,Elevated
+C00342,Value seeker,69,Branch,Midwest,Low
+C00343,Branch-assisted,80,Web,West,Moderate
+C00344,Digital-first,7,Mobile,South,Elevated
+C00345,Relationship-led,18,Contact center,Northeast,Low
+C00346,Value seeker,29,Branch,Midwest,Moderate
+C00347,Branch-assisted,40,Web,West,Elevated
+C00348,Digital-first,51,Mobile,South,Low
+C00349,Relationship-led,62,Contact center,Northeast,Moderate
+C00350,Value seeker,73,Branch,Midwest,Elevated
+C00351,Branch-assisted,84,Web,West,Low
+C00352,Digital-first,11,Mobile,South,Moderate
+C00353,Relationship-led,22,Contact center,Northeast,Elevated
+C00354,Value seeker,33,Branch,Midwest,Low
+C00355,Branch-assisted,44,Web,West,Moderate
+C00356,Digital-first,55,Mobile,South,Elevated
+C00357,Relationship-led,66,Contact center,Northeast,Low
+C00358,Value seeker,77,Branch,Midwest,Moderate
+C00359,Branch-assisted,4,Web,West,Elevated
+C00360,Digital-first,15,Mobile,South,Low
+C00361,Relationship-led,26,Contact center,Northeast,Moderate
+C00362,Value seeker,37,Branch,Midwest,Elevated
+C00363,Branch-assisted,48,Web,West,Low
+C00364,Digital-first,59,Mobile,South,Moderate
+C00365,Relationship-led,70,Contact center,Northeast,Elevated
+C00366,Value seeker,81,Branch,Midwest,Low
+C00367,Branch-assisted,8,Web,West,Moderate
+C00368,Digital-first,19,Mobile,South,Elevated
+C00369,Relationship-led,30,Contact center,Northeast,Low
+C00370,Value seeker,41,Branch,Midwest,Moderate
+C00371,Branch-assisted,52,Web,West,Elevated
+C00372,Digital-first,63,Mobile,South,Low
+C00373,Relationship-led,74,Contact center,Northeast,Moderate
+C00374,Value seeker,85,Branch,Midwest,Elevated
+C00375,Branch-assisted,12,Web,West,Low
+C00376,Digital-first,23,Mobile,South,Moderate
+C00377,Relationship-led,34,Contact center,Northeast,Elevated
+C00378,Value seeker,45,Branch,Midwest,Low
+C00379,Branch-assisted,56,Web,West,Moderate
+C00380,Digital-first,67,Mobile,South,Elevated
+C00381,Relationship-led,78,Contact center,Northeast,Low
+C00382,Value seeker,5,Branch,Midwest,Moderate
+C00383,Branch-assisted,16,Web,West,Elevated
+C00384,Digital-first,27,Mobile,South,Low
+C00385,Relationship-led,38,Contact center,Northeast,Moderate
+C00386,Value seeker,49,Branch,Midwest,Elevated
+C00387,Branch-assisted,60,Web,West,Low
+C00388,Digital-first,71,Mobile,South,Moderate
+C00389,Relationship-led,82,Contact center,Northeast,Elevated
+C00390,Value seeker,9,Branch,Midwest,Low
+C00391,Branch-assisted,20,Web,West,Moderate
+C00392,Digital-first,31,Mobile,South,Elevated
+C00393,Relationship-led,42,Contact center,Northeast,Low
+C00394,Value seeker,53,Branch,Midwest,Moderate
+C00395,Branch-assisted,64,Web,West,Elevated
+C00396,Digital-first,75,Mobile,South,Low
+C00397,Relationship-led,86,Contact center,Northeast,Moderate
+C00398,Value seeker,13,Branch,Midwest,Elevated
+C00399,Branch-assisted,24,Web,West,Low
+C00400,Digital-first,35,Mobile,South,Moderate
+C00401,Relationship-led,46,Contact center,Northeast,Elevated
+C00402,Value seeker,57,Branch,Midwest,Low
+C00403,Branch-assisted,68,Web,West,Moderate
+C00404,Digital-first,79,Mobile,South,Elevated
+C00405,Relationship-led,6,Contact center,Northeast,Low
+C00406,Value seeker,17,Branch,Midwest,Moderate
+C00407,Branch-assisted,28,Web,West,Elevated
+C00408,Digital-first,39,Mobile,South,Low
+C00409,Relationship-led,50,Contact center,Northeast,Moderate
+C00410,Value seeker,61,Branch,Midwest,Elevated
+C00411,Branch-assisted,72,Web,West,Low
+C00412,Digital-first,83,Mobile,South,Moderate
+C00413,Relationship-led,10,Contact center,Northeast,Elevated
+C00414,Value seeker,21,Branch,Midwest,Low
+C00415,Branch-assisted,32,Web,West,Moderate
+C00416,Digital-first,43,Mobile,South,Elevated
+C00417,Relationship-led,54,Contact center,Northeast,Low
+C00418,Value seeker,65,Branch,Midwest,Moderate
+C00419,Branch-assisted,76,Web,West,Elevated
+C00420,Digital-first,3,Mobile,South,Low
+C00421,Relationship-led,14,Contact center,Northeast,Moderate
+C00422,Value seeker,25,Branch,Midwest,Elevated
+C00423,Branch-assisted,36,Web,West,Low
+C00424,Digital-first,47,Mobile,South,Moderate
+C00425,Relationship-led,58,Contact center,Northeast,Elevated
+C00426,Value seeker,69,Branch,Midwest,Low
+C00427,Branch-assisted,80,Web,West,Moderate
+C00428,Digital-first,7,Mobile,South,Elevated
+C00429,Relationship-led,18,Contact center,Northeast,Low
+C00430,Value seeker,29,Branch,Midwest,Moderate
+C00431,Branch-assisted,40,Web,West,Elevated
+C00432,Digital-first,51,Mobile,South,Low
+C00433,Relationship-led,62,Contact center,Northeast,Moderate
+C00434,Value seeker,73,Branch,Midwest,Elevated
+C00435,Branch-assisted,84,Web,West,Low
+C00436,Digital-first,11,Mobile,South,Moderate
+C00437,Relationship-led,22,Contact center,Northeast,Elevated
+C00438,Value seeker,33,Branch,Midwest,Low
+C00439,Branch-assisted,44,Web,West,Moderate
+C00440,Digital-first,55,Mobile,South,Elevated
+C00441,Relationship-led,66,Contact center,Northeast,Low
+C00442,Value seeker,77,Branch,Midwest,Moderate
+C00443,Branch-assisted,4,Web,West,Elevated
+C00444,Digital-first,15,Mobile,South,Low
+C00445,Relationship-led,26,Contact center,Northeast,Moderate
+C00446,Value seeker,37,Branch,Midwest,Elevated
+C00447,Branch-assisted,48,Web,West,Low
+C00448,Digital-first,59,Mobile,South,Moderate
+C00449,Relationship-led,70,Contact center,Northeast,Elevated
+C00450,Value seeker,81,Branch,Midwest,Low
+C00451,Branch-assisted,8,Web,West,Moderate
+C00452,Digital-first,19,Mobile,South,Elevated
+C00453,Relationship-led,30,Contact center,Northeast,Low
+C00454,Value seeker,41,Branch,Midwest,Moderate
+C00455,Branch-assisted,52,Web,West,Elevated
+C00456,Digital-first,63,Mobile,South,Low
+C00457,Relationship-led,74,Contact center,Northeast,Moderate
+C00458,Value seeker,85,Branch,Midwest,Elevated
+C00459,Branch-assisted,12,Web,West,Low
+C00460,Digital-first,23,Mobile,South,Moderate
+C00461,Relationship-led,34,Contact center,Northeast,Elevated
+C00462,Value seeker,45,Branch,Midwest,Low
+C00463,Branch-assisted,56,Web,West,Moderate
+C00464,Digital-first,67,Mobile,South,Elevated
+C00465,Relationship-led,78,Contact center,Northeast,Low
+C00466,Value seeker,5,Branch,Midwest,Moderate
+C00467,Branch-assisted,16,Web,West,Elevated
+C00468,Digital-first,27,Mobile,South,Low
+C00469,Relationship-led,38,Contact center,Northeast,Moderate
+C00470,Value seeker,49,Branch,Midwest,Elevated
+C00471,Branch-assisted,60,Web,West,Low
+C00472,Digital-first,71,Mobile,South,Moderate
+C00473,Relationship-led,82,Contact center,Northeast,Elevated
+C00474,Value seeker,9,Branch,Midwest,Low
+C00475,Branch-assisted,20,Web,West,Moderate
+C00476,Digital-first,31,Mobile,South,Elevated
+C00477,Relationship-led,42,Contact center,Northeast,Low
+C00478,Value seeker,53,Branch,Midwest,Moderate
+C00479,Branch-assisted,64,Web,West,Elevated
+C00480,Digital-first,75,Mobile,South,Low
+C00481,Relationship-led,86,Contact center,Northeast,Moderate
+C00482,Value seeker,13,Branch,Midwest,Elevated
+C00483,Branch-assisted,24,Web,West,Low
+C00484,Digital-first,35,Mobile,South,Moderate
+C00485,Relationship-led,46,Contact center,Northeast,Elevated
+C00486,Value seeker,57,Branch,Midwest,Low
+C00487,Branch-assisted,68,Web,West,Moderate
+C00488,Digital-first,79,Mobile,South,Elevated
+C00489,Relationship-led,6,Contact center,Northeast,Low
+C00490,Value seeker,17,Branch,Midwest,Moderate
+C00491,Branch-assisted,28,Web,West,Elevated
+C00492,Digital-first,39,Mobile,South,Low
+C00493,Relationship-led,50,Contact center,Northeast,Moderate
+C00494,Value seeker,61,Branch,Midwest,Elevated
+C00495,Branch-assisted,72,Web,West,Low
+C00496,Digital-first,83,Mobile,South,Moderate
+C00497,Relationship-led,10,Contact center,Northeast,Elevated
+C00498,Value seeker,21,Branch,Midwest,Low
+C00499,Branch-assisted,32,Web,West,Moderate
+C00500,Digital-first,43,Mobile,South,Elevated
+C00501,Relationship-led,54,Contact center,Northeast,Low
+C00502,Value seeker,65,Branch,Midwest,Moderate
+C00503,Branch-assisted,76,Web,West,Elevated
+C00504,Digital-first,3,Mobile,South,Low
+C00505,Relationship-led,14,Contact center,Northeast,Moderate
+C00506,Value seeker,25,Branch,Midwest,Elevated
+C00507,Branch-assisted,36,Web,West,Low
+C00508,Digital-first,47,Mobile,South,Moderate
+C00509,Relationship-led,58,Contact center,Northeast,Elevated
+C00510,Value seeker,69,Branch,Midwest,Low
+C00511,Branch-assisted,80,Web,West,Moderate
+C00512,Digital-first,7,Mobile,South,Elevated
+C00513,Relationship-led,18,Contact center,Northeast,Low
+C00514,Value seeker,29,Branch,Midwest,Moderate
+C00515,Branch-assisted,40,Web,West,Elevated
+C00516,Digital-first,51,Mobile,South,Low
+C00517,Relationship-led,62,Contact center,Northeast,Moderate
+C00518,Value seeker,73,Branch,Midwest,Elevated
+C00519,Branch-assisted,84,Web,West,Low
+C00520,Digital-first,11,Mobile,South,Moderate
+C00521,Relationship-led,22,Contact center,Northeast,Elevated
+C00522,Value seeker,33,Branch,Midwest,Low
+C00523,Branch-assisted,44,Web,West,Moderate
+C00524,Digital-first,55,Mobile,South,Elevated
+C00525,Relationship-led,66,Contact center,Northeast,Low
+C00526,Value seeker,77,Branch,Midwest,Moderate
+C00527,Branch-assisted,4,Web,West,Elevated
+C00528,Digital-first,15,Mobile,South,Low
+C00529,Relationship-led,26,Contact center,Northeast,Moderate
+C00530,Value seeker,37,Branch,Midwest,Elevated
+C00531,Branch-assisted,48,Web,West,Low
+C00532,Digital-first,59,Mobile,South,Moderate
+C00533,Relationship-led,70,Contact center,Northeast,Elevated
+C00534,Value seeker,81,Branch,Midwest,Low
+C00535,Branch-assisted,8,Web,West,Moderate
+C00536,Digital-first,19,Mobile,South,Elevated
+C00537,Relationship-led,30,Contact center,Northeast,Low
+C00538,Value seeker,41,Branch,Midwest,Moderate
+C00539,Branch-assisted,52,Web,West,Elevated
+C00540,Digital-first,63,Mobile,South,Low
+C00541,Relationship-led,74,Contact center,Northeast,Moderate
+C00542,Value seeker,85,Branch,Midwest,Elevated
+C00543,Branch-assisted,12,Web,West,Low
+C00544,Digital-first,23,Mobile,South,Moderate
+C00545,Relationship-led,34,Contact center,Northeast,Elevated
+C00546,Value seeker,45,Branch,Midwest,Low
+C00547,Branch-assisted,56,Web,West,Moderate
+C00548,Digital-first,67,Mobile,South,Elevated
+C00549,Relationship-led,78,Contact center,Northeast,Low
+C00550,Value seeker,5,Branch,Midwest,Moderate
+C00551,Branch-assisted,16,Web,West,Elevated
+C00552,Digital-first,27,Mobile,South,Low
+C00553,Relationship-led,38,Contact center,Northeast,Moderate
+C00554,Value seeker,49,Branch,Midwest,Elevated
+C00555,Branch-assisted,60,Web,West,Low
+C00556,Digital-first,71,Mobile,South,Moderate
+C00557,Relationship-led,82,Contact center,Northeast,Elevated
+C00558,Value seeker,9,Branch,Midwest,Low
+C00559,Branch-assisted,20,Web,West,Moderate
+C00560,Digital-first,31,Mobile,South,Elevated
+C00561,Relationship-led,42,Contact center,Northeast,Low
+C00562,Value seeker,53,Branch,Midwest,Moderate
+C00563,Branch-assisted,64,Web,West,Elevated
+C00564,Digital-first,75,Mobile,South,Low
+C00565,Relationship-led,86,Contact center,Northeast,Moderate
+C00566,Value seeker,13,Branch,Midwest,Elevated
+C00567,Branch-assisted,24,Web,West,Low
+C00568,Digital-first,35,Mobile,South,Moderate
+C00569,Relationship-led,46,Contact center,Northeast,Elevated
+C00570,Value seeker,57,Branch,Midwest,Low
+C00571,Branch-assisted,68,Web,West,Moderate
+C00572,Digital-first,79,Mobile,South,Elevated
+C00573,Relationship-led,6,Contact center,Northeast,Low
+C00574,Value seeker,17,Branch,Midwest,Moderate
+C00575,Branch-assisted,28,Web,West,Elevated
+C00576,Digital-first,39,Mobile,South,Low
+C00577,Relationship-led,50,Contact center,Northeast,Moderate
+C00578,Value seeker,61,Branch,Midwest,Elevated
+C00579,Branch-assisted,72,Web,West,Low
+C00580,Digital-first,83,Mobile,South,Moderate
+C00581,Relationship-led,10,Contact center,Northeast,Elevated
+C00582,Value seeker,21,Branch,Midwest,Low
+C00583,Branch-assisted,32,Web,West,Moderate
+C00584,Digital-first,43,Mobile,South,Elevated
+C00585,Relationship-led,54,Contact center,Northeast,Low
+C00586,Value seeker,65,Branch,Midwest,Moderate
+C00587,Branch-assisted,76,Web,West,Elevated
+C00588,Digital-first,3,Mobile,South,Low
+C00589,Relationship-led,14,Contact center,Northeast,Moderate
+C00590,Value seeker,25,Branch,Midwest,Elevated
+C00591,Branch-assisted,36,Web,West,Low
+C00592,Digital-first,47,Mobile,South,Moderate
+C00593,Relationship-led,58,Contact center,Northeast,Elevated
+C00594,Value seeker,69,Branch,Midwest,Low
+C00595,Branch-assisted,80,Web,West,Moderate
+C00596,Digital-first,7,Mobile,South,Elevated
+C00597,Relationship-led,18,Contact center,Northeast,Low
+C00598,Value seeker,29,Branch,Midwest,Moderate
+C00599,Branch-assisted,40,Web,West,Elevated
+C00600,Digital-first,51,Mobile,South,Low
+C00601,Relationship-led,62,Contact center,Northeast,Moderate
+C00602,Value seeker,73,Branch,Midwest,Elevated
+C00603,Branch-assisted,84,Web,West,Low
+C00604,Digital-first,11,Mobile,South,Moderate
+C00605,Relationship-led,22,Contact center,Northeast,Elevated
+C00606,Value seeker,33,Branch,Midwest,Low
+C00607,Branch-assisted,44,Web,West,Moderate
+C00608,Digital-first,55,Mobile,South,Elevated
+C00609,Relationship-led,66,Contact center,Northeast,Low
+C00610,Value seeker,77,Branch,Midwest,Moderate
+C00611,Branch-assisted,4,Web,West,Elevated
+C00612,Digital-first,15,Mobile,South,Low
+C00613,Relationship-led,26,Contact center,Northeast,Moderate
+C00614,Value seeker,37,Branch,Midwest,Elevated
+C00615,Branch-assisted,48,Web,West,Low
+C00616,Digital-first,59,Mobile,South,Moderate
+C00617,Relationship-led,70,Contact center,Northeast,Elevated
+C00618,Value seeker,81,Branch,Midwest,Low
+C00619,Branch-assisted,8,Web,West,Moderate
+C00620,Digital-first,19,Mobile,South,Elevated
+C00621,Relationship-led,30,Contact center,Northeast,Low
+C00622,Value seeker,41,Branch,Midwest,Moderate
+C00623,Branch-assisted,52,Web,West,Elevated
+C00624,Digital-first,63,Mobile,South,Low
+C00625,Relationship-led,74,Contact center,Northeast,Moderate
+C00626,Value seeker,85,Branch,Midwest,Elevated
+C00627,Branch-assisted,12,Web,West,Low
+C00628,Digital-first,23,Mobile,South,Moderate
+C00629,Relationship-led,34,Contact center,Northeast,Elevated
+C00630,Value seeker,45,Branch,Midwest,Low
+C00631,Branch-assisted,56,Web,West,Moderate
+C00632,Digital-first,67,Mobile,South,Elevated
+C00633,Relationship-led,78,Contact center,Northeast,Low
+C00634,Value seeker,5,Branch,Midwest,Moderate
+C00635,Branch-assisted,16,Web,West,Elevated
+C00636,Digital-first,27,Mobile,South,Low
+C00637,Relationship-led,38,Contact center,Northeast,Moderate
+C00638,Value seeker,49,Branch,Midwest,Elevated
+C00639,Branch-assisted,60,Web,West,Low
+C00640,Digital-first,71,Mobile,South,Moderate
+C00641,Relationship-led,82,Contact center,Northeast,Elevated
+C00642,Value seeker,9,Branch,Midwest,Low
+C00643,Branch-assisted,20,Web,West,Moderate
+C00644,Digital-first,31,Mobile,South,Elevated
+C00645,Relationship-led,42,Contact center,Northeast,Low
+C00646,Value seeker,53,Branch,Midwest,Moderate
+C00647,Branch-assisted,64,Web,West,Elevated
+C00648,Digital-first,75,Mobile,South,Low
+C00649,Relationship-led,86,Contact center,Northeast,Moderate
+C00650,Value seeker,13,Branch,Midwest,Elevated
+C00651,Branch-assisted,24,Web,West,Low
+C00652,Digital-first,35,Mobile,South,Moderate
+C00653,Relationship-led,46,Contact center,Northeast,Elevated
+C00654,Value seeker,57,Branch,Midwest,Low
+C00655,Branch-assisted,68,Web,West,Moderate
+C00656,Digital-first,79,Mobile,South,Elevated
+C00657,Relationship-led,6,Contact center,Northeast,Low
+C00658,Value seeker,17,Branch,Midwest,Moderate
+C00659,Branch-assisted,28,Web,West,Elevated
+C00660,Digital-first,39,Mobile,South,Low
+C00661,Relationship-led,50,Contact center,Northeast,Moderate
+C00662,Value seeker,61,Branch,Midwest,Elevated
+C00663,Branch-assisted,72,Web,West,Low
+C00664,Digital-first,83,Mobile,South,Moderate
+C00665,Relationship-led,10,Contact center,Northeast,Elevated
+C00666,Value seeker,21,Branch,Midwest,Low
+C00667,Branch-assisted,32,Web,West,Moderate
+C00668,Digital-first,43,Mobile,South,Elevated
+C00669,Relationship-led,54,Contact center,Northeast,Low
+C00670,Value seeker,65,Branch,Midwest,Moderate
+C00671,Branch-assisted,76,Web,West,Elevated
+C00672,Digital-first,3,Mobile,South,Low
+C00673,Relationship-led,14,Contact center,Northeast,Moderate
+C00674,Value seeker,25,Branch,Midwest,Elevated
+C00675,Branch-assisted,36,Web,West,Low
+C00676,Digital-first,47,Mobile,South,Moderate
+C00677,Relationship-led,58,Contact center,Northeast,Elevated
+C00678,Value seeker,69,Branch,Midwest,Low
+C00679,Branch-assisted,80,Web,West,Moderate
+C00680,Digital-first,7,Mobile,South,Elevated
+C00681,Relationship-led,18,Contact center,Northeast,Low
+C00682,Value seeker,29,Branch,Midwest,Moderate
+C00683,Branch-assisted,40,Web,West,Elevated
+C00684,Digital-first,51,Mobile,South,Low
+C00685,Relationship-led,62,Contact center,Northeast,Moderate
+C00686,Value seeker,73,Branch,Midwest,Elevated
+C00687,Branch-assisted,84,Web,West,Low
+C00688,Digital-first,11,Mobile,South,Moderate
+C00689,Relationship-led,22,Contact center,Northeast,Elevated
+C00690,Value seeker,33,Branch,Midwest,Low
+C00691,Branch-assisted,44,Web,West,Moderate
+C00692,Digital-first,55,Mobile,South,Elevated
+C00693,Relationship-led,66,Contact center,Northeast,Low
+C00694,Value seeker,77,Branch,Midwest,Moderate
+C00695,Branch-assisted,4,Web,West,Elevated
+C00696,Digital-first,15,Mobile,South,Low
+C00697,Relationship-led,26,Contact center,Northeast,Moderate
+C00698,Value seeker,37,Branch,Midwest,Elevated
+C00699,Branch-assisted,48,Web,West,Low
+C00700,Digital-first,59,Mobile,South,Moderate
+C00701,Relationship-led,70,Contact center,Northeast,Elevated
+C00702,Value seeker,81,Branch,Midwest,Low
+C00703,Branch-assisted,8,Web,West,Moderate
+C00704,Digital-first,19,Mobile,South,Elevated
+C00705,Relationship-led,30,Contact center,Northeast,Low
+C00706,Value seeker,41,Branch,Midwest,Moderate
+C00707,Branch-assisted,52,Web,West,Elevated
+C00708,Digital-first,63,Mobile,South,Low
+C00709,Relationship-led,74,Contact center,Northeast,Moderate
+C00710,Value seeker,85,Branch,Midwest,Elevated
+C00711,Branch-assisted,12,Web,West,Low
+C00712,Digital-first,23,Mobile,South,Moderate
+C00713,Relationship-led,34,Contact center,Northeast,Elevated
+C00714,Value seeker,45,Branch,Midwest,Low
+C00715,Branch-assisted,56,Web,West,Moderate
+C00716,Digital-first,67,Mobile,South,Elevated
+C00717,Relationship-led,78,Contact center,Northeast,Low
+C00718,Value seeker,5,Branch,Midwest,Moderate
+C00719,Branch-assisted,16,Web,West,Elevated
+C00720,Digital-first,27,Mobile,South,Low
+C00721,Relationship-led,38,Contact center,Northeast,Moderate
+C00722,Value seeker,49,Branch,Midwest,Elevated
+C00723,Branch-assisted,60,Web,West,Low
+C00724,Digital-first,71,Mobile,South,Moderate
+C00725,Relationship-led,82,Contact center,Northeast,Elevated
+C00726,Value seeker,9,Branch,Midwest,Low
+C00727,Branch-assisted,20,Web,West,Moderate
+C00728,Digital-first,31,Mobile,South,Elevated
+C00729,Relationship-led,42,Contact center,Northeast,Low
+C00730,Value seeker,53,Branch,Midwest,Moderate
+C00731,Branch-assisted,64,Web,West,Elevated
+C00732,Digital-first,75,Mobile,South,Low
+C00733,Relationship-led,86,Contact center,Northeast,Moderate
+C00734,Value seeker,13,Branch,Midwest,Elevated
+C00735,Branch-assisted,24,Web,West,Low
+C00736,Digital-first,35,Mobile,South,Moderate
+C00737,Relationship-led,46,Contact center,Northeast,Elevated
+C00738,Value seeker,57,Branch,Midwest,Low
+C00739,Branch-assisted,68,Web,West,Moderate
+C00740,Digital-first,79,Mobile,South,Elevated
+C00741,Relationship-led,6,Contact center,Northeast,Low
+C00742,Value seeker,17,Branch,Midwest,Moderate
+C00743,Branch-assisted,28,Web,West,Elevated
+C00744,Digital-first,39,Mobile,South,Low
+C00745,Relationship-led,50,Contact center,Northeast,Moderate
+C00746,Value seeker,61,Branch,Midwest,Elevated
+C00747,Branch-assisted,72,Web,West,Low
+C00748,Digital-first,83,Mobile,South,Moderate
+C00749,Relationship-led,10,Contact center,Northeast,Elevated
+C00750,Value seeker,21,Branch,Midwest,Low
+C00751,Branch-assisted,32,Web,West,Moderate
+C00752,Digital-first,43,Mobile,South,Elevated
+C00753,Relationship-led,54,Contact center,Northeast,Low
+C00754,Value seeker,65,Branch,Midwest,Moderate
+C00755,Branch-assisted,76,Web,West,Elevated
+C00756,Digital-first,3,Mobile,South,Low
+C00757,Relationship-led,14,Contact center,Northeast,Moderate
+C00758,Value seeker,25,Branch,Midwest,Elevated
+C00759,Branch-assisted,36,Web,West,Low
+C00760,Digital-first,47,Mobile,South,Moderate
+C00761,Relationship-led,58,Contact center,Northeast,Elevated
+C00762,Value seeker,69,Branch,Midwest,Low
+C00763,Branch-assisted,80,Web,West,Moderate
+C00764,Digital-first,7,Mobile,South,Elevated
+C00765,Relationship-led,18,Contact center,Northeast,Low
+C00766,Value seeker,29,Branch,Midwest,Moderate
+C00767,Branch-assisted,40,Web,West,Elevated
+C00768,Digital-first,51,Mobile,South,Low
+C00769,Relationship-led,62,Contact center,Northeast,Moderate
+C00770,Value seeker,73,Branch,Midwest,Elevated
+C00771,Branch-assisted,84,Web,West,Low
+C00772,Digital-first,11,Mobile,South,Moderate
+C00773,Relationship-led,22,Contact center,Northeast,Elevated
+C00774,Value seeker,33,Branch,Midwest,Low
+C00775,Branch-assisted,44,Web,West,Moderate
+C00776,Digital-first,55,Mobile,South,Elevated
+C00777,Relationship-led,66,Contact center,Northeast,Low
+C00778,Value seeker,77,Branch,Midwest,Moderate
+C00779,Branch-assisted,4,Web,West,Elevated
+C00780,Digital-first,15,Mobile,South,Low
+C00781,Relationship-led,26,Contact center,Northeast,Moderate
+C00782,Value seeker,37,Branch,Midwest,Elevated
+C00783,Branch-assisted,48,Web,West,Low
+C00784,Digital-first,59,Mobile,South,Moderate
+C00785,Relationship-led,70,Contact center,Northeast,Elevated
+C00786,Value seeker,81,Branch,Midwest,Low
+C00787,Branch-assisted,8,Web,West,Moderate
+C00788,Digital-first,19,Mobile,South,Elevated
+C00789,Relationship-led,30,Contact center,Northeast,Low
+C00790,Value seeker,41,Branch,Midwest,Moderate
+C00791,Branch-assisted,52,Web,West,Elevated
+C00792,Digital-first,63,Mobile,South,Low
+C00793,Relationship-led,74,Contact center,Northeast,Moderate
+C00794,Value seeker,85,Branch,Midwest,Elevated
+C00795,Branch-assisted,12,Web,West,Low
+C00796,Digital-first,23,Mobile,South,Moderate
+C00797,Relationship-led,34,Contact center,Northeast,Elevated
+C00798,Value seeker,45,Branch,Midwest,Low
+C00799,Branch-assisted,56,Web,West,Moderate
+C00800,Digital-first,67,Mobile,South,Elevated
+C00801,Relationship-led,78,Contact center,Northeast,Low
+C00802,Value seeker,5,Branch,Midwest,Moderate
+C00803,Branch-assisted,16,Web,West,Elevated
+C00804,Digital-first,27,Mobile,South,Low
+C00805,Relationship-led,38,Contact center,Northeast,Moderate
+C00806,Value seeker,49,Branch,Midwest,Elevated
+C00807,Branch-assisted,60,Web,West,Low
+C00808,Digital-first,71,Mobile,South,Moderate
+C00809,Relationship-led,82,Contact center,Northeast,Elevated
+C00810,Value seeker,9,Branch,Midwest,Low
+C00811,Branch-assisted,20,Web,West,Moderate
+C00812,Digital-first,31,Mobile,South,Elevated
+C00813,Relationship-led,42,Contact center,Northeast,Low
+C00814,Value seeker,53,Branch,Midwest,Moderate
+C00815,Branch-assisted,64,Web,West,Elevated
+C00816,Digital-first,75,Mobile,South,Low
+C00817,Relationship-led,86,Contact center,Northeast,Moderate
+C00818,Value seeker,13,Branch,Midwest,Elevated
+C00819,Branch-assisted,24,Web,West,Low
+C00820,Digital-first,35,Mobile,South,Moderate
+C00821,Relationship-led,46,Contact center,Northeast,Elevated
+C00822,Value seeker,57,Branch,Midwest,Low
+C00823,Branch-assisted,68,Web,West,Moderate
+C00824,Digital-first,79,Mobile,South,Elevated
+C00825,Relationship-led,6,Contact center,Northeast,Low
+C00826,Value seeker,17,Branch,Midwest,Moderate
+C00827,Branch-assisted,28,Web,West,Elevated
+C00828,Digital-first,39,Mobile,South,Low
+C00829,Relationship-led,50,Contact center,Northeast,Moderate
+C00830,Value seeker,61,Branch,Midwest,Elevated
+C00831,Branch-assisted,72,Web,West,Low
+C00832,Digital-first,83,Mobile,South,Moderate
+C00833,Relationship-led,10,Contact center,Northeast,Elevated
+C00834,Value seeker,21,Branch,Midwest,Low
+C00835,Branch-assisted,32,Web,West,Moderate
+C00836,Digital-first,43,Mobile,South,Elevated
+C00837,Relationship-led,54,Contact center,Northeast,Low
+C00838,Value seeker,65,Branch,Midwest,Moderate
+C00839,Branch-assisted,76,Web,West,Elevated
+C00840,Digital-first,3,Mobile,South,Low
+C00841,Relationship-led,14,Contact center,Northeast,Moderate
+C00842,Value seeker,25,Branch,Midwest,Elevated
+C00843,Branch-assisted,36,Web,West,Low
+C00844,Digital-first,47,Mobile,South,Moderate
+C00845,Relationship-led,58,Contact center,Northeast,Elevated
+C00846,Value seeker,69,Branch,Midwest,Low
+C00847,Branch-assisted,80,Web,West,Moderate
+C00848,Digital-first,7,Mobile,South,Elevated
+C00849,Relationship-led,18,Contact center,Northeast,Low
+C00850,Value seeker,29,Branch,Midwest,Moderate
+C00851,Branch-assisted,40,Web,West,Elevated
+C00852,Digital-first,51,Mobile,South,Low
+C00853,Relationship-led,62,Contact center,Northeast,Moderate
+C00854,Value seeker,73,Branch,Midwest,Elevated
+C00855,Branch-assisted,84,Web,West,Low
+C00856,Digital-first,11,Mobile,South,Moderate
+C00857,Relationship-led,22,Contact center,Northeast,Elevated
+C00858,Value seeker,33,Branch,Midwest,Low
+C00859,Branch-assisted,44,Web,West,Moderate
+C00860,Digital-first,55,Mobile,South,Elevated
+C00861,Relationship-led,66,Contact center,Northeast,Low
+C00862,Value seeker,77,Branch,Midwest,Moderate
+C00863,Branch-assisted,4,Web,West,Elevated
+C00864,Digital-first,15,Mobile,South,Low
+C00865,Relationship-led,26,Contact center,Northeast,Moderate
+C00866,Value seeker,37,Branch,Midwest,Elevated
+C00867,Branch-assisted,48,Web,West,Low
+C00868,Digital-first,59,Mobile,South,Moderate
+C00869,Relationship-led,70,Contact center,Northeast,Elevated
+C00870,Value seeker,81,Branch,Midwest,Low
+C00871,Branch-assisted,8,Web,West,Moderate
+C00872,Digital-first,19,Mobile,South,Elevated
+C00873,Relationship-led,30,Contact center,Northeast,Low
+C00874,Value seeker,41,Branch,Midwest,Moderate
+C00875,Branch-assisted,52,Web,West,Elevated
+C00876,Digital-first,63,Mobile,South,Low
+C00877,Relationship-led,74,Contact center,Northeast,Moderate
+C00878,Value seeker,85,Branch,Midwest,Elevated
+C00879,Branch-assisted,12,Web,West,Low
+C00880,Digital-first,23,Mobile,South,Moderate
+C00881,Relationship-led,34,Contact center,Northeast,Elevated
+C00882,Value seeker,45,Branch,Midwest,Low
+C00883,Branch-assisted,56,Web,West,Moderate
+C00884,Digital-first,67,Mobile,South,Elevated
+C00885,Relationship-led,78,Contact center,Northeast,Low
+C00886,Value seeker,5,Branch,Midwest,Moderate
+C00887,Branch-assisted,16,Web,West,Elevated
+C00888,Digital-first,27,Mobile,South,Low
+C00889,Relationship-led,38,Contact center,Northeast,Moderate
+C00890,Value seeker,49,Branch,Midwest,Elevated
+C00891,Branch-assisted,60,Web,West,Low
+C00892,Digital-first,71,Mobile,South,Moderate
+C00893,Relationship-led,82,Contact center,Northeast,Elevated
+C00894,Value seeker,9,Branch,Midwest,Low
+C00895,Branch-assisted,20,Web,West,Moderate
+C00896,Digital-first,31,Mobile,South,Elevated
+C00897,Relationship-led,42,Contact center,Northeast,Low
+C00898,Value seeker,53,Branch,Midwest,Moderate
+C00899,Branch-assisted,64,Web,West,Elevated
+C00900,Digital-first,75,Mobile,South,Low
+C00901,Relationship-led,86,Contact center,Northeast,Moderate
+C00902,Value seeker,13,Branch,Midwest,Elevated
+C00903,Branch-assisted,24,Web,West,Low
+C00904,Digital-first,35,Mobile,South,Moderate
+C00905,Relationship-led,46,Contact center,Northeast,Elevated
+C00906,Value seeker,57,Branch,Midwest,Low
+C00907,Branch-assisted,68,Web,West,Moderate
+C00908,Digital-first,79,Mobile,South,Elevated
+C00909,Relationship-led,6,Contact center,Northeast,Low
+C00910,Value seeker,17,Branch,Midwest,Moderate
+C00911,Branch-assisted,28,Web,West,Elevated
+C00912,Digital-first,39,Mobile,South,Low
+C00913,Relationship-led,50,Contact center,Northeast,Moderate
+C00914,Value seeker,61,Branch,Midwest,Elevated
+C00915,Branch-assisted,72,Web,West,Low
+C00916,Digital-first,83,Mobile,South,Moderate
+C00917,Relationship-led,10,Contact center,Northeast,Elevated
+C00918,Value seeker,21,Branch,Midwest,Low
+C00919,Branch-assisted,32,Web,West,Moderate
+C00920,Digital-first,43,Mobile,South,Elevated
+C00921,Relationship-led,54,Contact center,Northeast,Low
+C00922,Value seeker,65,Branch,Midwest,Moderate
+C00923,Branch-assisted,76,Web,West,Elevated
+C00924,Digital-first,3,Mobile,South,Low
+C00925,Relationship-led,14,Contact center,Northeast,Moderate
+C00926,Value seeker,25,Branch,Midwest,Elevated
+C00927,Branch-assisted,36,Web,West,Low
+C00928,Digital-first,47,Mobile,South,Moderate
+C00929,Relationship-led,58,Contact center,Northeast,Elevated
+C00930,Value seeker,69,Branch,Midwest,Low
+C00931,Branch-assisted,80,Web,West,Moderate
+C00932,Digital-first,7,Mobile,South,Elevated
+C00933,Relationship-led,18,Contact center,Northeast,Low
+C00934,Value seeker,29,Branch,Midwest,Moderate
+C00935,Branch-assisted,40,Web,West,Elevated
+C00936,Digital-first,51,Mobile,South,Low
+C00937,Relationship-led,62,Contact center,Northeast,Moderate
+C00938,Value seeker,73,Branch,Midwest,Elevated
+C00939,Branch-assisted,84,Web,West,Low
+C00940,Digital-first,11,Mobile,South,Moderate
+C00941,Relationship-led,22,Contact center,Northeast,Elevated
+C00942,Value seeker,33,Branch,Midwest,Low
+C00943,Branch-assisted,44,Web,West,Moderate
+C00944,Digital-first,55,Mobile,South,Elevated
+C00945,Relationship-led,66,Contact center,Northeast,Low
+C00946,Value seeker,77,Branch,Midwest,Moderate
+C00947,Branch-assisted,4,Web,West,Elevated
+C00948,Digital-first,15,Mobile,South,Low
+C00949,Relationship-led,26,Contact center,Northeast,Moderate
+C00950,Value seeker,37,Branch,Midwest,Elevated
+C00951,Branch-assisted,48,Web,West,Low
+C00952,Digital-first,59,Mobile,South,Moderate
+C00953,Relationship-led,70,Contact center,Northeast,Elevated
+C00954,Value seeker,81,Branch,Midwest,Low
+C00955,Branch-assisted,8,Web,West,Moderate
+C00956,Digital-first,19,Mobile,South,Elevated
+C00957,Relationship-led,30,Contact center,Northeast,Low
+C00958,Value seeker,41,Branch,Midwest,Moderate
+C00959,Branch-assisted,52,Web,West,Elevated
+C00960,Digital-first,63,Mobile,South,Low
+C00961,Relationship-led,74,Contact center,Northeast,Moderate
+C00962,Value seeker,85,Branch,Midwest,Elevated
+C00963,Branch-assisted,12,Web,West,Low
+C00964,Digital-first,23,Mobile,South,Moderate
+C00965,Relationship-led,34,Contact center,Northeast,Elevated
+C00966,Value seeker,45,Branch,Midwest,Low
+C00967,Branch-assisted,56,Web,West,Moderate
+C00968,Digital-first,67,Mobile,South,Elevated
+C00969,Relationship-led,78,Contact center,Northeast,Low
+C00970,Value seeker,5,Branch,Midwest,Moderate
+C00971,Branch-assisted,16,Web,West,Elevated
+C00972,Digital-first,27,Mobile,South,Low
+C00973,Relationship-led,38,Contact center,Northeast,Moderate
+C00974,Value seeker,49,Branch,Midwest,Elevated
+C00975,Branch-assisted,60,Web,West,Low
+C00976,Digital-first,71,Mobile,South,Moderate
+C00977,Relationship-led,82,Contact center,Northeast,Elevated
+C00978,Value seeker,9,Branch,Midwest,Low
+C00979,Branch-assisted,20,Web,West,Moderate
+C00980,Digital-first,31,Mobile,South,Elevated
+C00981,Relationship-led,42,Contact center,Northeast,Low
+C00982,Value seeker,53,Branch,Midwest,Moderate
+C00983,Branch-assisted,64,Web,West,Elevated
+C00984,Digital-first,75,Mobile,South,Low
+C00985,Relationship-led,86,Contact center,Northeast,Moderate
+C00986,Value seeker,13,Branch,Midwest,Elevated
+C00987,Branch-assisted,24,Web,West,Low
+C00988,Digital-first,35,Mobile,South,Moderate
+C00989,Relationship-led,46,Contact center,Northeast,Elevated
+C00990,Value seeker,57,Branch,Midwest,Low
+C00991,Branch-assisted,68,Web,West,Moderate
+C00992,Digital-first,79,Mobile,South,Elevated
+C00993,Relationship-led,6,Contact center,Northeast,Low
+C00994,Value seeker,17,Branch,Midwest,Moderate
+C00995,Branch-assisted,28,Web,West,Elevated
+C00996,Digital-first,39,Mobile,South,Low
+C00997,Relationship-led,50,Contact center,Northeast,Moderate
+C00998,Value seeker,61,Branch,Midwest,Elevated
+C00999,Branch-assisted,72,Web,West,Low
+C01000,Digital-first,83,Mobile,South,Moderate
+C01001,Relationship-led,10,Contact center,Northeast,Elevated
+C01002,Value seeker,21,Branch,Midwest,Low
+C01003,Branch-assisted,32,Web,West,Moderate
+C01004,Digital-first,43,Mobile,South,Elevated
+C01005,Relationship-led,54,Contact center,Northeast,Low
+C01006,Value seeker,65,Branch,Midwest,Moderate
+C01007,Branch-assisted,76,Web,West,Elevated
+C01008,Digital-first,3,Mobile,South,Low
+C01009,Relationship-led,14,Contact center,Northeast,Moderate
+C01010,Value seeker,25,Branch,Midwest,Elevated
+C01011,Branch-assisted,36,Web,West,Low
+C01012,Digital-first,47,Mobile,South,Moderate
+C01013,Relationship-led,58,Contact center,Northeast,Elevated
+C01014,Value seeker,69,Branch,Midwest,Low
+C01015,Branch-assisted,80,Web,West,Moderate
+C01016,Digital-first,7,Mobile,South,Elevated
+C01017,Relationship-led,18,Contact center,Northeast,Low
+C01018,Value seeker,29,Branch,Midwest,Moderate
+C01019,Branch-assisted,40,Web,West,Elevated
+C01020,Digital-first,51,Mobile,South,Low
+C01021,Relationship-led,62,Contact center,Northeast,Moderate
+C01022,Value seeker,73,Branch,Midwest,Elevated
+C01023,Branch-assisted,84,Web,West,Low
+C01024,Digital-first,11,Mobile,South,Moderate
+C01025,Relationship-led,22,Contact center,Northeast,Elevated
+C01026,Value seeker,33,Branch,Midwest,Low
+C01027,Branch-assisted,44,Web,West,Moderate
+C01028,Digital-first,55,Mobile,South,Elevated
+C01029,Relationship-led,66,Contact center,Northeast,Low
+C01030,Value seeker,77,Branch,Midwest,Moderate
+C01031,Branch-assisted,4,Web,West,Elevated
+C01032,Digital-first,15,Mobile,South,Low
+C01033,Relationship-led,26,Contact center,Northeast,Moderate
+C01034,Value seeker,37,Branch,Midwest,Elevated
+C01035,Branch-assisted,48,Web,West,Low
+C01036,Digital-first,59,Mobile,South,Moderate
+C01037,Relationship-led,70,Contact center,Northeast,Elevated
+C01038,Value seeker,81,Branch,Midwest,Low
+C01039,Branch-assisted,8,Web,West,Moderate
+C01040,Digital-first,19,Mobile,South,Elevated
+C01041,Relationship-led,30,Contact center,Northeast,Low
+C01042,Value seeker,41,Branch,Midwest,Moderate
+C01043,Branch-assisted,52,Web,West,Elevated
+C01044,Digital-first,63,Mobile,South,Low
+C01045,Relationship-led,74,Contact center,Northeast,Moderate
+C01046,Value seeker,85,Branch,Midwest,Elevated
+C01047,Branch-assisted,12,Web,West,Low
+C01048,Digital-first,23,Mobile,South,Moderate
+C01049,Relationship-led,34,Contact center,Northeast,Elevated
+C01050,Value seeker,45,Branch,Midwest,Low
+C01051,Branch-assisted,56,Web,West,Moderate
+C01052,Digital-first,67,Mobile,South,Elevated
+C01053,Relationship-led,78,Contact center,Northeast,Low
+C01054,Value seeker,5,Branch,Midwest,Moderate
+C01055,Branch-assisted,16,Web,West,Elevated
+C01056,Digital-first,27,Mobile,South,Low
+C01057,Relationship-led,38,Contact center,Northeast,Moderate
+C01058,Value seeker,49,Branch,Midwest,Elevated
+C01059,Branch-assisted,60,Web,West,Low
+C01060,Digital-first,71,Mobile,South,Moderate
+C01061,Relationship-led,82,Contact center,Northeast,Elevated
+C01062,Value seeker,9,Branch,Midwest,Low
+C01063,Branch-assisted,20,Web,West,Moderate
+C01064,Digital-first,31,Mobile,South,Elevated
+C01065,Relationship-led,42,Contact center,Northeast,Low
+C01066,Value seeker,53,Branch,Midwest,Moderate
+C01067,Branch-assisted,64,Web,West,Elevated
+C01068,Digital-first,75,Mobile,South,Low
+C01069,Relationship-led,86,Contact center,Northeast,Moderate
+C01070,Value seeker,13,Branch,Midwest,Elevated
+C01071,Branch-assisted,24,Web,West,Low
+C01072,Digital-first,35,Mobile,South,Moderate
+C01073,Relationship-led,46,Contact center,Northeast,Elevated
+C01074,Value seeker,57,Branch,Midwest,Low
+C01075,Branch-assisted,68,Web,West,Moderate
+C01076,Digital-first,79,Mobile,South,Elevated
+C01077,Relationship-led,6,Contact center,Northeast,Low
+C01078,Value seeker,17,Branch,Midwest,Moderate
+C01079,Branch-assisted,28,Web,West,Elevated
+C01080,Digital-first,39,Mobile,South,Low
+C01081,Relationship-led,50,Contact center,Northeast,Moderate
+C01082,Value seeker,61,Branch,Midwest,Elevated
+C01083,Branch-assisted,72,Web,West,Low
+C01084,Digital-first,83,Mobile,South,Moderate
+C01085,Relationship-led,10,Contact center,Northeast,Elevated
+C01086,Value seeker,21,Branch,Midwest,Low
+C01087,Branch-assisted,32,Web,West,Moderate
+C01088,Digital-first,43,Mobile,South,Elevated
+C01089,Relationship-led,54,Contact center,Northeast,Low
+C01090,Value seeker,65,Branch,Midwest,Moderate
+C01091,Branch-assisted,76,Web,West,Elevated
+C01092,Digital-first,3,Mobile,South,Low
+C01093,Relationship-led,14,Contact center,Northeast,Moderate
+C01094,Value seeker,25,Branch,Midwest,Elevated
+C01095,Branch-assisted,36,Web,West,Low
+C01096,Digital-first,47,Mobile,South,Moderate
+C01097,Relationship-led,58,Contact center,Northeast,Elevated
+C01098,Value seeker,69,Branch,Midwest,Low
+C01099,Branch-assisted,80,Web,West,Moderate
+C01100,Digital-first,7,Mobile,South,Elevated
+C01101,Relationship-led,18,Contact center,Northeast,Low
+C01102,Value seeker,29,Branch,Midwest,Moderate
+C01103,Branch-assisted,40,Web,West,Elevated
+C01104,Digital-first,51,Mobile,South,Low
+C01105,Relationship-led,62,Contact center,Northeast,Moderate
+C01106,Value seeker,73,Branch,Midwest,Elevated
+C01107,Branch-assisted,84,Web,West,Low
+C01108,Digital-first,11,Mobile,South,Moderate
+C01109,Relationship-led,22,Contact center,Northeast,Elevated
+C01110,Value seeker,33,Branch,Midwest,Low
+C01111,Branch-assisted,44,Web,West,Moderate
+C01112,Digital-first,55,Mobile,South,Elevated
+C01113,Relationship-led,66,Contact center,Northeast,Low
+C01114,Value seeker,77,Branch,Midwest,Moderate
+C01115,Branch-assisted,4,Web,West,Elevated
+C01116,Digital-first,15,Mobile,South,Low
+C01117,Relationship-led,26,Contact center,Northeast,Moderate
+C01118,Value seeker,37,Branch,Midwest,Elevated
+C01119,Branch-assisted,48,Web,West,Low
+C01120,Digital-first,59,Mobile,South,Moderate
+C01121,Relationship-led,70,Contact center,Northeast,Elevated
+C01122,Value seeker,81,Branch,Midwest,Low
+C01123,Branch-assisted,8,Web,West,Moderate
+C01124,Digital-first,19,Mobile,South,Elevated
+C01125,Relationship-led,30,Contact center,Northeast,Low
+C01126,Value seeker,41,Branch,Midwest,Moderate
+C01127,Branch-assisted,52,Web,West,Elevated
+C01128,Digital-first,63,Mobile,South,Low
+C01129,Relationship-led,74,Contact center,Northeast,Moderate
+C01130,Value seeker,85,Branch,Midwest,Elevated
+C01131,Branch-assisted,12,Web,West,Low
+C01132,Digital-first,23,Mobile,South,Moderate
+C01133,Relationship-led,34,Contact center,Northeast,Elevated
+C01134,Value seeker,45,Branch,Midwest,Low
+C01135,Branch-assisted,56,Web,West,Moderate
+C01136,Digital-first,67,Mobile,South,Elevated
+C01137,Relationship-led,78,Contact center,Northeast,Low
+C01138,Value seeker,5,Branch,Midwest,Moderate
+C01139,Branch-assisted,16,Web,West,Elevated
+C01140,Digital-first,27,Mobile,South,Low
+C01141,Relationship-led,38,Contact center,Northeast,Moderate
+C01142,Value seeker,49,Branch,Midwest,Elevated
+C01143,Branch-assisted,60,Web,West,Low
+C01144,Digital-first,71,Mobile,South,Moderate
+C01145,Relationship-led,82,Contact center,Northeast,Elevated
+C01146,Value seeker,9,Branch,Midwest,Low
+C01147,Branch-assisted,20,Web,West,Moderate
+C01148,Digital-first,31,Mobile,South,Elevated
+C01149,Relationship-led,42,Contact center,Northeast,Low
+C01150,Value seeker,53,Branch,Midwest,Moderate
+C01151,Branch-assisted,64,Web,West,Elevated
+C01152,Digital-first,75,Mobile,South,Low
+C01153,Relationship-led,86,Contact center,Northeast,Moderate
+C01154,Value seeker,13,Branch,Midwest,Elevated
+C01155,Branch-assisted,24,Web,West,Low
+C01156,Digital-first,35,Mobile,South,Moderate
+C01157,Relationship-led,46,Contact center,Northeast,Elevated
+C01158,Value seeker,57,Branch,Midwest,Low
+C01159,Branch-assisted,68,Web,West,Moderate
+C01160,Digital-first,79,Mobile,South,Elevated
+C01161,Relationship-led,6,Contact center,Northeast,Low
+C01162,Value seeker,17,Branch,Midwest,Moderate
+C01163,Branch-assisted,28,Web,West,Elevated
+C01164,Digital-first,39,Mobile,South,Low
+C01165,Relationship-led,50,Contact center,Northeast,Moderate
+C01166,Value seeker,61,Branch,Midwest,Elevated
+C01167,Branch-assisted,72,Web,West,Low
+C01168,Digital-first,83,Mobile,South,Moderate
+C01169,Relationship-led,10,Contact center,Northeast,Elevated
+C01170,Value seeker,21,Branch,Midwest,Low
+C01171,Branch-assisted,32,Web,West,Moderate
+C01172,Digital-first,43,Mobile,South,Elevated
+C01173,Relationship-led,54,Contact center,Northeast,Low
+C01174,Value seeker,65,Branch,Midwest,Moderate
+C01175,Branch-assisted,76,Web,West,Elevated
+C01176,Digital-first,3,Mobile,South,Low
+C01177,Relationship-led,14,Contact center,Northeast,Moderate
+C01178,Value seeker,25,Branch,Midwest,Elevated
+C01179,Branch-assisted,36,Web,West,Low
+C01180,Digital-first,47,Mobile,South,Moderate
+C01181,Relationship-led,58,Contact center,Northeast,Elevated
+C01182,Value seeker,69,Branch,Midwest,Low
+C01183,Branch-assisted,80,Web,West,Moderate
+C01184,Digital-first,7,Mobile,South,Elevated
+C01185,Relationship-led,18,Contact center,Northeast,Low
+C01186,Value seeker,29,Branch,Midwest,Moderate
+C01187,Branch-assisted,40,Web,West,Elevated
+C01188,Digital-first,51,Mobile,South,Low
+C01189,Relationship-led,62,Contact center,Northeast,Moderate
+C01190,Value seeker,73,Branch,Midwest,Elevated
+C01191,Branch-assisted,84,Web,West,Low
+C01192,Digital-first,11,Mobile,South,Moderate
+C01193,Relationship-led,22,Contact center,Northeast,Elevated
+C01194,Value seeker,33,Branch,Midwest,Low
+C01195,Branch-assisted,44,Web,West,Moderate
+C01196,Digital-first,55,Mobile,South,Elevated
+C01197,Relationship-led,66,Contact center,Northeast,Low
+C01198,Value seeker,77,Branch,Midwest,Moderate
+C01199,Branch-assisted,4,Web,West,Elevated
+C01200,Digital-first,15,Mobile,South,Low
+C01201,Relationship-led,26,Contact center,Northeast,Moderate
+C01202,Value seeker,37,Branch,Midwest,Elevated
+C01203,Branch-assisted,48,Web,West,Low
+C01204,Digital-first,59,Mobile,South,Moderate
+C01205,Relationship-led,70,Contact center,Northeast,Elevated
+C01206,Value seeker,81,Branch,Midwest,Low
+C01207,Branch-assisted,8,Web,West,Moderate
+C01208,Digital-first,19,Mobile,South,Elevated
+C01209,Relationship-led,30,Contact center,Northeast,Low
+C01210,Value seeker,41,Branch,Midwest,Moderate
+C01211,Branch-assisted,52,Web,West,Elevated
+C01212,Digital-first,63,Mobile,South,Low
+C01213,Relationship-led,74,Contact center,Northeast,Moderate
+C01214,Value seeker,85,Branch,Midwest,Elevated
+C01215,Branch-assisted,12,Web,West,Low
+C01216,Digital-first,23,Mobile,South,Moderate
+C01217,Relationship-led,34,Contact center,Northeast,Elevated
+C01218,Value seeker,45,Branch,Midwest,Low
+C01219,Branch-assisted,56,Web,West,Moderate
+C01220,Digital-first,67,Mobile,South,Elevated
+C01221,Relationship-led,78,Contact center,Northeast,Low
+C01222,Value seeker,5,Branch,Midwest,Moderate
+C01223,Branch-assisted,16,Web,West,Elevated
+C01224,Digital-first,27,Mobile,South,Low
+C01225,Relationship-led,38,Contact center,Northeast,Moderate
+C01226,Value seeker,49,Branch,Midwest,Elevated
+C01227,Branch-assisted,60,Web,West,Low
+C01228,Digital-first,71,Mobile,South,Moderate
+C01229,Relationship-led,82,Contact center,Northeast,Elevated
+C01230,Value seeker,9,Branch,Midwest,Low
+C01231,Branch-assisted,20,Web,West,Moderate
+C01232,Digital-first,31,Mobile,South,Elevated
+C01233,Relationship-led,42,Contact center,Northeast,Low
+C01234,Value seeker,53,Branch,Midwest,Moderate
+C01235,Branch-assisted,64,Web,West,Elevated
+C01236,Digital-first,75,Mobile,South,Low
+C01237,Relationship-led,86,Contact center,Northeast,Moderate
+C01238,Value seeker,13,Branch,Midwest,Elevated
+C01239,Branch-assisted,24,Web,West,Low
+C01240,Digital-first,35,Mobile,South,Moderate
+C01241,Relationship-led,46,Contact center,Northeast,Elevated
+C01242,Value seeker,57,Branch,Midwest,Low
+C01243,Branch-assisted,68,Web,West,Moderate
+C01244,Digital-first,79,Mobile,South,Elevated
+C01245,Relationship-led,6,Contact center,Northeast,Low
+C01246,Value seeker,17,Branch,Midwest,Moderate
+C01247,Branch-assisted,28,Web,West,Elevated
+C01248,Digital-first,39,Mobile,South,Low
+C01249,Relationship-led,50,Contact center,Northeast,Moderate
+C01250,Value seeker,61,Branch,Midwest,Elevated
+C01251,Branch-assisted,72,Web,West,Low
+C01252,Digital-first,83,Mobile,South,Moderate
+C01253,Relationship-led,10,Contact center,Northeast,Elevated
+C01254,Value seeker,21,Branch,Midwest,Low
+C01255,Branch-assisted,32,Web,West,Moderate
+C01256,Digital-first,43,Mobile,South,Elevated
+C01257,Relationship-led,54,Contact center,Northeast,Low
+C01258,Value seeker,65,Branch,Midwest,Moderate
+C01259,Branch-assisted,76,Web,West,Elevated
+C01260,Digital-first,3,Mobile,South,Low
+C01261,Relationship-led,14,Contact center,Northeast,Moderate
+C01262,Value seeker,25,Branch,Midwest,Elevated
+C01263,Branch-assisted,36,Web,West,Low
+C01264,Digital-first,47,Mobile,South,Moderate
+C01265,Relationship-led,58,Contact center,Northeast,Elevated
+C01266,Value seeker,69,Branch,Midwest,Low
+C01267,Branch-assisted,80,Web,West,Moderate
+C01268,Digital-first,7,Mobile,South,Elevated
+C01269,Relationship-led,18,Contact center,Northeast,Low
+C01270,Value seeker,29,Branch,Midwest,Moderate
+C01271,Branch-assisted,40,Web,West,Elevated
+C01272,Digital-first,51,Mobile,South,Low
+C01273,Relationship-led,62,Contact center,Northeast,Moderate
+C01274,Value seeker,73,Branch,Midwest,Elevated
+C01275,Branch-assisted,84,Web,West,Low
+C01276,Digital-first,11,Mobile,South,Moderate
+C01277,Relationship-led,22,Contact center,Northeast,Elevated
+C01278,Value seeker,33,Branch,Midwest,Low
+C01279,Branch-assisted,44,Web,West,Moderate
+C01280,Digital-first,55,Mobile,South,Elevated
+C01281,Relationship-led,66,Contact center,Northeast,Low
+C01282,Value seeker,77,Branch,Midwest,Moderate
+C01283,Branch-assisted,4,Web,West,Elevated
+C01284,Digital-first,15,Mobile,South,Low
+C01285,Relationship-led,26,Contact center,Northeast,Moderate
+C01286,Value seeker,37,Branch,Midwest,Elevated
+C01287,Branch-assisted,48,Web,West,Low
+C01288,Digital-first,59,Mobile,South,Moderate
+C01289,Relationship-led,70,Contact center,Northeast,Elevated
+C01290,Value seeker,81,Branch,Midwest,Low
+C01291,Branch-assisted,8,Web,West,Moderate
+C01292,Digital-first,19,Mobile,South,Elevated
+C01293,Relationship-led,30,Contact center,Northeast,Low
+C01294,Value seeker,41,Branch,Midwest,Moderate
+C01295,Branch-assisted,52,Web,West,Elevated
+C01296,Digital-first,63,Mobile,South,Low
+C01297,Relationship-led,74,Contact center,Northeast,Moderate
+C01298,Value seeker,85,Branch,Midwest,Elevated
+C01299,Branch-assisted,12,Web,West,Low
+C01300,Digital-first,23,Mobile,South,Moderate
+C01301,Relationship-led,34,Contact center,Northeast,Elevated
+C01302,Value seeker,45,Branch,Midwest,Low
+C01303,Branch-assisted,56,Web,West,Moderate
+C01304,Digital-first,67,Mobile,South,Elevated
+C01305,Relationship-led,78,Contact center,Northeast,Low
+C01306,Value seeker,5,Branch,Midwest,Moderate
+C01307,Branch-assisted,16,Web,West,Elevated
+C01308,Digital-first,27,Mobile,South,Low
+C01309,Relationship-led,38,Contact center,Northeast,Moderate
+C01310,Value seeker,49,Branch,Midwest,Elevated
+C01311,Branch-assisted,60,Web,West,Low
+C01312,Digital-first,71,Mobile,South,Moderate
+C01313,Relationship-led,82,Contact center,Northeast,Elevated
+C01314,Value seeker,9,Branch,Midwest,Low
+C01315,Branch-assisted,20,Web,West,Moderate
+C01316,Digital-first,31,Mobile,South,Elevated
+C01317,Relationship-led,42,Contact center,Northeast,Low
+C01318,Value seeker,53,Branch,Midwest,Moderate
+C01319,Branch-assisted,64,Web,West,Elevated
+C01320,Digital-first,75,Mobile,South,Low
+C01321,Relationship-led,86,Contact center,Northeast,Moderate
+C01322,Value seeker,13,Branch,Midwest,Elevated
+C01323,Branch-assisted,24,Web,West,Low
+C01324,Digital-first,35,Mobile,South,Moderate
+C01325,Relationship-led,46,Contact center,Northeast,Elevated
+C01326,Value seeker,57,Branch,Midwest,Low
+C01327,Branch-assisted,68,Web,West,Moderate
+C01328,Digital-first,79,Mobile,South,Elevated
+C01329,Relationship-led,6,Contact center,Northeast,Low
+C01330,Value seeker,17,Branch,Midwest,Moderate
+C01331,Branch-assisted,28,Web,West,Elevated
+C01332,Digital-first,39,Mobile,South,Low
+C01333,Relationship-led,50,Contact center,Northeast,Moderate
+C01334,Value seeker,61,Branch,Midwest,Elevated
+C01335,Branch-assisted,72,Web,West,Low
+C01336,Digital-first,83,Mobile,South,Moderate
+C01337,Relationship-led,10,Contact center,Northeast,Elevated
+C01338,Value seeker,21,Branch,Midwest,Low
+C01339,Branch-assisted,32,Web,West,Moderate
+C01340,Digital-first,43,Mobile,South,Elevated
+C01341,Relationship-led,54,Contact center,Northeast,Low
+C01342,Value seeker,65,Branch,Midwest,Moderate
+C01343,Branch-assisted,76,Web,West,Elevated
+C01344,Digital-first,3,Mobile,South,Low
+C01345,Relationship-led,14,Contact center,Northeast,Moderate
+C01346,Value seeker,25,Branch,Midwest,Elevated
+C01347,Branch-assisted,36,Web,West,Low
+C01348,Digital-first,47,Mobile,South,Moderate
+C01349,Relationship-led,58,Contact center,Northeast,Elevated
+C01350,Value seeker,69,Branch,Midwest,Low
+C01351,Branch-assisted,80,Web,West,Moderate
+C01352,Digital-first,7,Mobile,South,Elevated
+C01353,Relationship-led,18,Contact center,Northeast,Low
+C01354,Value seeker,29,Branch,Midwest,Moderate
+C01355,Branch-assisted,40,Web,West,Elevated
+C01356,Digital-first,51,Mobile,South,Low
+C01357,Relationship-led,62,Contact center,Northeast,Moderate
+C01358,Value seeker,73,Branch,Midwest,Elevated
+C01359,Branch-assisted,84,Web,West,Low
+C01360,Digital-first,11,Mobile,South,Moderate
+C01361,Relationship-led,22,Contact center,Northeast,Elevated
+C01362,Value seeker,33,Branch,Midwest,Low
+C01363,Branch-assisted,44,Web,West,Moderate
+C01364,Digital-first,55,Mobile,South,Elevated
+C01365,Relationship-led,66,Contact center,Northeast,Low
+C01366,Value seeker,77,Branch,Midwest,Moderate
+C01367,Branch-assisted,4,Web,West,Elevated
+C01368,Digital-first,15,Mobile,South,Low
+C01369,Relationship-led,26,Contact center,Northeast,Moderate
+C01370,Value seeker,37,Branch,Midwest,Elevated
+C01371,Branch-assisted,48,Web,West,Low
+C01372,Digital-first,59,Mobile,South,Moderate
+C01373,Relationship-led,70,Contact center,Northeast,Elevated
+C01374,Value seeker,81,Branch,Midwest,Low
+C01375,Branch-assisted,8,Web,West,Moderate
+C01376,Digital-first,19,Mobile,South,Elevated
+C01377,Relationship-led,30,Contact center,Northeast,Low
+C01378,Value seeker,41,Branch,Midwest,Moderate
+C01379,Branch-assisted,52,Web,West,Elevated
+C01380,Digital-first,63,Mobile,South,Low
+C01381,Relationship-led,74,Contact center,Northeast,Moderate
+C01382,Value seeker,85,Branch,Midwest,Elevated
+C01383,Branch-assisted,12,Web,West,Low
+C01384,Digital-first,23,Mobile,South,Moderate
+C01385,Relationship-led,34,Contact center,Northeast,Elevated
+C01386,Value seeker,45,Branch,Midwest,Low
+C01387,Branch-assisted,56,Web,West,Moderate
+C01388,Digital-first,67,Mobile,South,Elevated
+C01389,Relationship-led,78,Contact center,Northeast,Low
+C01390,Value seeker,5,Branch,Midwest,Moderate
+C01391,Branch-assisted,16,Web,West,Elevated
+C01392,Digital-first,27,Mobile,South,Low
+C01393,Relationship-led,38,Contact center,Northeast,Moderate
+C01394,Value seeker,49,Branch,Midwest,Elevated
+C01395,Branch-assisted,60,Web,West,Low
+C01396,Digital-first,71,Mobile,South,Moderate
+C01397,Relationship-led,82,Contact center,Northeast,Elevated
+C01398,Value seeker,9,Branch,Midwest,Low
+C01399,Branch-assisted,20,Web,West,Moderate
+C01400,Digital-first,31,Mobile,South,Elevated
+C01401,Relationship-led,42,Contact center,Northeast,Low
+C01402,Value seeker,53,Branch,Midwest,Moderate
+C01403,Branch-assisted,64,Web,West,Elevated
+C01404,Digital-first,75,Mobile,South,Low
+C01405,Relationship-led,86,Contact center,Northeast,Moderate
+C01406,Value seeker,13,Branch,Midwest,Elevated
+C01407,Branch-assisted,24,Web,West,Low
+C01408,Digital-first,35,Mobile,South,Moderate
+C01409,Relationship-led,46,Contact center,Northeast,Elevated
+C01410,Value seeker,57,Branch,Midwest,Low
+C01411,Branch-assisted,68,Web,West,Moderate
+C01412,Digital-first,79,Mobile,South,Elevated
+C01413,Relationship-led,6,Contact center,Northeast,Low
+C01414,Value seeker,17,Branch,Midwest,Moderate
+C01415,Branch-assisted,28,Web,West,Elevated
+C01416,Digital-first,39,Mobile,South,Low
+C01417,Relationship-led,50,Contact center,Northeast,Moderate
+C01418,Value seeker,61,Branch,Midwest,Elevated
+C01419,Branch-assisted,72,Web,West,Low
+C01420,Digital-first,83,Mobile,South,Moderate
+C01421,Relationship-led,10,Contact center,Northeast,Elevated
+C01422,Value seeker,21,Branch,Midwest,Low
+C01423,Branch-assisted,32,Web,West,Moderate
+C01424,Digital-first,43,Mobile,South,Elevated
+C01425,Relationship-led,54,Contact center,Northeast,Low
+C01426,Value seeker,65,Branch,Midwest,Moderate
+C01427,Branch-assisted,76,Web,West,Elevated
+C01428,Digital-first,3,Mobile,South,Low
+C01429,Relationship-led,14,Contact center,Northeast,Moderate
+C01430,Value seeker,25,Branch,Midwest,Elevated
+C01431,Branch-assisted,36,Web,West,Low
+C01432,Digital-first,47,Mobile,South,Moderate
+C01433,Relationship-led,58,Contact center,Northeast,Elevated
+C01434,Value seeker,69,Branch,Midwest,Low
+C01435,Branch-assisted,80,Web,West,Moderate
+C01436,Digital-first,7,Mobile,South,Elevated
+C01437,Relationship-led,18,Contact center,Northeast,Low
+C01438,Value seeker,29,Branch,Midwest,Moderate
+C01439,Branch-assisted,40,Web,West,Elevated
+C01440,Digital-first,51,Mobile,South,Low
+C01441,Relationship-led,62,Contact center,Northeast,Moderate
+C01442,Value seeker,73,Branch,Midwest,Elevated
+C01443,Branch-assisted,84,Web,West,Low
+C01444,Digital-first,11,Mobile,South,Moderate
+C01445,Relationship-led,22,Contact center,Northeast,Elevated
+C01446,Value seeker,33,Branch,Midwest,Low
+C01447,Branch-assisted,44,Web,West,Moderate
+C01448,Digital-first,55,Mobile,South,Elevated
+C01449,Relationship-led,66,Contact center,Northeast,Low
+C01450,Value seeker,77,Branch,Midwest,Moderate
+C01451,Branch-assisted,4,Web,West,Elevated
+C01452,Digital-first,15,Mobile,South,Low
+C01453,Relationship-led,26,Contact center,Northeast,Moderate
+C01454,Value seeker,37,Branch,Midwest,Elevated
+C01455,Branch-assisted,48,Web,West,Low
+C01456,Digital-first,59,Mobile,South,Moderate
+C01457,Relationship-led,70,Contact center,Northeast,Elevated
+C01458,Value seeker,81,Branch,Midwest,Low
+C01459,Branch-assisted,8,Web,West,Moderate
+C01460,Digital-first,19,Mobile,South,Elevated
+C01461,Relationship-led,30,Contact center,Northeast,Low
+C01462,Value seeker,41,Branch,Midwest,Moderate
+C01463,Branch-assisted,52,Web,West,Elevated
+C01464,Digital-first,63,Mobile,South,Low
+C01465,Relationship-led,74,Contact center,Northeast,Moderate
+C01466,Value seeker,85,Branch,Midwest,Elevated
+C01467,Branch-assisted,12,Web,West,Low
+C01468,Digital-first,23,Mobile,South,Moderate
+C01469,Relationship-led,34,Contact center,Northeast,Elevated
+C01470,Value seeker,45,Branch,Midwest,Low
+C01471,Branch-assisted,56,Web,West,Moderate
+C01472,Digital-first,67,Mobile,South,Elevated
+C01473,Relationship-led,78,Contact center,Northeast,Low
+C01474,Value seeker,5,Branch,Midwest,Moderate
+C01475,Branch-assisted,16,Web,West,Elevated
+C01476,Digital-first,27,Mobile,South,Low
+C01477,Relationship-led,38,Contact center,Northeast,Moderate
+C01478,Value seeker,49,Branch,Midwest,Elevated
+C01479,Branch-assisted,60,Web,West,Low
+C01480,Digital-first,71,Mobile,South,Moderate
+C01481,Relationship-led,82,Contact center,Northeast,Elevated
+C01482,Value seeker,9,Branch,Midwest,Low
+C01483,Branch-assisted,20,Web,West,Moderate
+C01484,Digital-first,31,Mobile,South,Elevated
+C01485,Relationship-led,42,Contact center,Northeast,Low
+C01486,Value seeker,53,Branch,Midwest,Moderate
+C01487,Branch-assisted,64,Web,West,Elevated
+C01488,Digital-first,75,Mobile,South,Low
+C01489,Relationship-led,86,Contact center,Northeast,Moderate
+C01490,Value seeker,13,Branch,Midwest,Elevated
+C01491,Branch-assisted,24,Web,West,Low
+C01492,Digital-first,35,Mobile,South,Moderate
+C01493,Relationship-led,46,Contact center,Northeast,Elevated
+C01494,Value seeker,57,Branch,Midwest,Low
+C01495,Branch-assisted,68,Web,West,Moderate
+C01496,Digital-first,79,Mobile,South,Elevated
+C01497,Relationship-led,6,Contact center,Northeast,Low
+C01498,Value seeker,17,Branch,Midwest,Moderate
+C01499,Branch-assisted,28,Web,West,Elevated
+C01500,Digital-first,39,Mobile,South,Low

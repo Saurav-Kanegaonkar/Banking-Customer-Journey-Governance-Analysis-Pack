@@ -1,0 +1,4 @@
+source_name,system,grain,owner,sensitivity
+Digital journey event stream,Synthetic event collector,one stage event,Digital Analytics,Demonstration only
+Customer profile dimension,Synthetic CRM extract,one customer,Customer Insights,Demonstration only
+Service case ledger,Synthetic case system,one case,Service Operations,Demonstration only

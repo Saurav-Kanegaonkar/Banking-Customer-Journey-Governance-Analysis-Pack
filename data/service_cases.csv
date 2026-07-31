@@ -1,0 +1,341 @@
+case_id,event_id,opened_date,journey_stage,issue_type,resolution_hours,escalated,channel
+S00001,E000043,2026-05-13,Apply,Offer ambiguity,7,0,Branch
+S00002,E000063,2026-06-02,Apply,Offer ambiguity,3,0,Branch
+S00003,E000065,2026-06-04,Fund account,Session timeout,17,0,Mobile
+S00004,E000073,2026-06-12,Apply,Offer ambiguity,1,0,Mobile
+S00005,E000089,2026-06-28,Identity review,Document mismatch,41,0,Mobile
+S00006,E000095,2026-04-04,Fund account,Session timeout,11,0,Branch
+S00007,E000113,2026-04-22,Apply,Offer ambiguity,65,0,Mobile
+S00008,E000119,2026-04-28,Identity review,Document mismatch,35,0,Branch
+S00009,E000129,2026-05-08,Identity review,Document mismatch,33,0,Mobile
+S00010,E000139,2026-05-18,Identity review,Document mismatch,31,1,Branch
+S00011,E000173,2026-06-21,Apply,Offer ambiguity,53,0,Mobile
+S00012,E000179,2026-06-27,Identity review,Document mismatch,23,0,Branch
+S00013,E000195,2026-04-13,Fund account,Session timeout,63,0,Branch
+S00014,E000199,2026-04-17,Identity review,Document mismatch,19,1,Branch
+S00015,E000219,2026-05-07,Identity review,Document mismatch,15,0,Branch
+S00016,E000223,2026-05-11,Apply,Offer ambiguity,43,0,Branch
+S00017,E000233,2026-05-21,Apply,Offer ambiguity,41,0,Mobile
+S00018,E000273,2026-06-30,Apply,Offer ambiguity,33,0,Mobile
+S00019,E000279,2026-04-06,Identity review,Document mismatch,3,0,Branch
+S00020,E000289,2026-04-16,Identity review,Document mismatch,1,1,Mobile
+S00021,E000299,2026-04-26,Identity review,Document mismatch,71,0,Branch
+S00022,E000303,2026-04-30,Apply,Offer ambiguity,27,0,Branch
+S00023,E000305,2026-05-02,Fund account,Session timeout,41,1,Mobile
+S00024,E000317,2026-05-14,Discover offer,Session timeout,53,0,Mobile
+S00025,E000327,2026-05-24,Discover offer,Session timeout,51,0,Branch
+S00026,E000329,2026-05-26,Identity review,Document mismatch,65,0,Mobile
+S00027,E000337,2026-06-03,Discover offer,Session timeout,49,0,Mobile
+S00028,E000349,2026-06-15,Identity review,Document mismatch,61,1,Mobile
+S00029,E000359,2026-06-25,Identity review,Document mismatch,59,0,Branch
+S00030,E000379,2026-04-15,Identity review,Document mismatch,55,1,Branch
+S00031,E000389,2026-04-25,Identity review,Document mismatch,53,0,Mobile
+S00032,E000393,2026-04-29,Apply,Offer ambiguity,9,0,Mobile
+S00033,E000395,2026-05-01,Fund account,Session timeout,23,0,Branch
+S00034,E000445,2026-06-20,Fund account,Session timeout,13,0,Mobile
+S00035,E000463,2026-04-08,Apply,Offer ambiguity,67,0,Branch
+S00036,E000465,2026-04-10,Fund account,Session timeout,9,0,Mobile
+S00037,E000471,2026-04-16,Authenticate,Session timeout,51,0,Branch
+S00038,E000495,2026-05-10,Fund account,Session timeout,3,1,Branch
+S00039,E000499,2026-05-14,Identity review,Document mismatch,31,1,Branch
+S00040,E000509,2026-05-24,Identity review,Document mismatch,29,0,Mobile
+S00041,E000511,2026-05-26,Authenticate,Session timeout,43,0,Branch
+S00042,E000513,2026-05-28,Apply,Offer ambiguity,57,0,Mobile
+S00043,E000515,2026-05-30,Fund account,Session timeout,71,0,Branch
+S00044,E000531,2026-06-15,Authenticate,Session timeout,39,0,Branch
+S00045,E000545,2026-06-29,Fund account,Session timeout,65,0,Mobile
+S00046,E000563,2026-04-17,Apply,Offer ambiguity,47,0,Branch
+S00047,E000599,2026-05-23,Identity review,Document mismatch,11,0,Branch
+S00048,E000609,2026-06-02,Identity review,Document mismatch,9,1,Mobile
+S00049,E000623,2026-06-16,Apply,Offer ambiguity,35,0,Branch
+S00050,E000625,2026-06-18,Fund account,Session timeout,49,0,Mobile
+S00051,E000649,2026-04-12,Identity review,Document mismatch,1,1,Mobile
+S00052,E000655,2026-04-18,Fund account,Session timeout,43,0,Branch
+S00053,E000659,2026-04-22,Identity review,Document mismatch,71,0,Branch
+S00054,E000663,2026-04-26,Apply,Offer ambiguity,27,0,Branch
+S00055,E000685,2026-05-18,Fund account,Session timeout,37,1,Mobile
+S00056,E000689,2026-05-22,Identity review,Document mismatch,65,0,Mobile
+S00057,E000693,2026-05-26,Apply,Offer ambiguity,21,0,Mobile
+S00058,E000735,2026-04-07,Fund account,Session timeout,27,0,Branch
+S00059,E000743,2026-04-15,Apply,Offer ambiguity,11,0,Branch
+S00060,E000755,2026-04-27,Fund account,Session timeout,23,0,Branch
+S00061,E000759,2026-05-01,Identity review,Document mismatch,51,0,Branch
+S00062,E000763,2026-05-05,Apply,Offer ambiguity,7,0,Branch
+S00063,E000769,2026-05-11,Identity review,Document mismatch,49,1,Mobile
+S00064,E000773,2026-05-15,Apply,Offer ambiguity,5,0,Mobile
+S00065,E000789,2026-05-31,Identity review,Document mismatch,45,0,Mobile
+S00066,E000803,2026-06-14,Apply,Offer ambiguity,71,0,Branch
+S00067,E000819,2026-06-30,Identity review,Document mismatch,39,0,Branch
+S00068,E000829,2026-04-10,Identity review,Document mismatch,37,1,Mobile
+S00069,E000833,2026-04-14,Apply,Offer ambiguity,65,0,Mobile
+S00070,E000847,2026-04-28,Discover offer,Session timeout,19,0,Branch
+S00071,E000859,2026-05-10,Identity review,Document mismatch,31,1,Branch
+S00072,E000883,2026-06-03,Apply,Offer ambiguity,55,0,Branch
+S00073,E000887,2026-06-07,Discover offer,Session timeout,11,0,Branch
+S00074,E000889,2026-06-09,Identity review,Document mismatch,25,1,Mobile
+S00075,E000913,2026-04-03,Apply,Offer ambiguity,49,1,Mobile
+S00076,E000965,2026-05-25,Fund account,Session timeout,53,0,Mobile
+S00077,E000975,2026-06-04,Fund account,Session timeout,51,0,Branch
+S00078,E000985,2026-06-14,Fund account,Session timeout,49,0,Mobile
+S00079,E000987,2026-06-16,Discover offer,Session timeout,63,0,Branch
+S00080,E001007,2026-04-06,Discover offer,Session timeout,59,0,Branch
+S00081,E001025,2026-04-24,Fund account,Session timeout,41,0,Mobile
+S00082,E001063,2026-06-01,Apply,Offer ambiguity,19,0,Branch
+S00083,E001065,2026-06-03,Fund account,Session timeout,33,1,Mobile
+S00084,E001075,2026-06-13,Fund account,Session timeout,31,0,Branch
+S00085,E001079,2026-06-17,Identity review,Document mismatch,59,0,Branch
+S00086,E001109,2026-04-17,Identity review,Document mismatch,53,0,Mobile
+S00087,E001119,2026-04-27,Identity review,Document mismatch,51,0,Branch
+S00088,E001123,2026-05-01,Apply,Offer ambiguity,7,0,Branch
+S00089,E001139,2026-05-17,Identity review,Document mismatch,47,0,Branch
+S00090,E001143,2026-05-21,Apply,Offer ambiguity,3,0,Branch
+S00091,E001145,2026-05-23,Fund account,Session timeout,17,0,Mobile
+S00092,E001149,2026-05-27,Identity review,Document mismatch,45,0,Mobile
+S00093,E001153,2026-05-31,Apply,Offer ambiguity,1,0,Mobile
+S00094,E001159,2026-06-06,Identity review,Document mismatch,43,1,Branch
+S00095,E001229,2026-05-16,Identity review,Document mismatch,29,0,Mobile
+S00096,E001239,2026-05-26,Identity review,Document mismatch,27,0,Branch
+S00097,E001249,2026-06-05,Identity review,Document mismatch,25,1,Mobile
+S00098,E001253,2026-06-09,Apply,Offer ambiguity,53,0,Mobile
+S00099,E001257,2026-06-13,Discover offer,Session timeout,9,0,Mobile
+S00100,E001269,2026-06-25,Identity review,Document mismatch,21,0,Mobile
+S00101,E001319,2026-05-15,Identity review,Document mismatch,11,0,Branch
+S00102,E001323,2026-05-19,Apply,Offer ambiguity,39,0,Branch
+S00103,E001329,2026-05-25,Identity review,Document mismatch,9,0,Mobile
+S00104,E001335,2026-05-31,Fund account,Session timeout,51,0,Branch
+S00105,E001343,2026-06-08,Apply,Offer ambiguity,35,0,Branch
+S00106,E001349,2026-06-14,Identity review,Document mismatch,5,0,Mobile
+S00107,E001353,2026-06-18,Apply,Offer ambiguity,33,0,Mobile
+S00108,E001363,2026-06-28,Apply,Offer ambiguity,31,0,Branch
+S00109,E001369,2026-04-04,Identity review,Document mismatch,1,1,Mobile
+S00110,E001393,2026-04-28,Apply,Offer ambiguity,25,0,Mobile
+S00111,E001403,2026-05-08,Apply,Offer ambiguity,23,0,Branch
+S00112,E001407,2026-05-12,Discover offer,Session timeout,51,1,Branch
+S00113,E001409,2026-05-14,Identity review,Document mismatch,65,0,Mobile
+S00114,E001439,2026-06-13,Identity review,Document mismatch,59,0,Branch
+S00115,E001443,2026-06-17,Apply,Offer ambiguity,15,0,Branch
+S00116,E001459,2026-04-03,Identity review,Document mismatch,55,1,Branch
+S00117,E001463,2026-04-07,Apply,Offer ambiguity,11,0,Branch
+S00118,E001477,2026-04-21,Discover offer,Session timeout,37,0,Mobile
+S00119,E001539,2026-06-22,Identity review,Document mismatch,39,0,Branch
+S00120,E001541,2026-06-24,Authenticate,Session timeout,53,0,Mobile
+S00121,E001555,2026-04-08,Fund account,Session timeout,7,0,Branch
+S00122,E001559,2026-04-12,Identity review,Document mismatch,35,1,Branch
+S00123,E001565,2026-04-18,Fund account,Session timeout,5,0,Mobile
+S00124,E001575,2026-04-28,Fund account,Session timeout,3,0,Branch
+S00125,E001583,2026-05-06,Apply,Offer ambiguity,59,0,Branch
+S00126,E001599,2026-05-22,Identity review,Document mismatch,27,0,Branch
+S00127,E001605,2026-05-28,Fund account,Session timeout,69,0,Mobile
+S00128,E001613,2026-06-05,Apply,Offer ambiguity,53,0,Mobile
+S00129,E001627,2026-06-19,Discover offer,Session timeout,7,0,Branch
+S00130,E001651,2026-04-13,Authenticate,Session timeout,31,0,Branch
+S00131,E001657,2026-04-19,Discover offer,Session timeout,1,0,Mobile
+S00132,E001675,2026-05-07,Fund account,Session timeout,55,0,Branch
+S00133,E001685,2026-05-17,Fund account,Session timeout,53,0,Mobile
+S00134,E001687,2026-05-19,Discover offer,Session timeout,67,0,Branch
+S00135,E001693,2026-05-25,Apply,Offer ambiguity,37,0,Mobile
+S00136,E001697,2026-05-29,Discover offer,Session timeout,65,0,Mobile
+S00137,E001699,2026-05-31,Identity review,Document mismatch,7,1,Branch
+S00138,E001705,2026-06-06,Fund account,Session timeout,49,0,Mobile
+S00139,E001719,2026-06-20,Identity review,Document mismatch,3,0,Branch
+S00140,E001729,2026-06-30,Identity review,Document mismatch,1,1,Mobile
+S00141,E001749,2026-04-20,Identity review,Document mismatch,69,1,Mobile
+S00142,E001755,2026-04-26,Fund account,Session timeout,39,0,Branch
+S00143,E001767,2026-05-08,Discover offer,Session timeout,51,0,Branch
+S00144,E001779,2026-05-20,Identity review,Document mismatch,63,0,Branch
+S00145,E001783,2026-05-24,Apply,Offer ambiguity,19,0,Branch
+S00146,E001793,2026-06-03,Apply,Offer ambiguity,17,0,Mobile
+S00147,E001819,2026-06-29,Identity review,Document mismatch,55,1,Branch
+S00148,E001839,2026-04-19,Identity review,Document mismatch,51,0,Branch
+S00149,E001843,2026-04-23,Apply,Offer ambiguity,7,0,Branch
+S00150,E001849,2026-04-29,Identity review,Document mismatch,49,1,Mobile
+S00151,E001873,2026-05-23,Apply,Offer ambiguity,1,0,Mobile
+S00152,E001875,2026-05-25,Fund account,Session timeout,15,0,Branch
+S00153,E001879,2026-05-29,Identity review,Document mismatch,43,1,Branch
+S00154,E001883,2026-06-02,Apply,Offer ambiguity,71,0,Branch
+S00155,E001897,2026-06-16,Discover offer,Session timeout,25,0,Mobile
+S00156,E001899,2026-06-18,Identity review,Document mismatch,39,0,Branch
+S00157,E001905,2026-06-24,Fund account,Session timeout,9,0,Mobile
+S00158,E001907,2026-06-26,Discover offer,Session timeout,23,0,Branch
+S00159,E001913,2026-04-02,Apply,Offer ambiguity,65,0,Mobile
+S00160,E001951,2026-05-10,Authenticate,Session timeout,43,0,Branch
+S00161,E001979,2026-06-07,Identity review,Document mismatch,23,0,Branch
+S00162,E001989,2026-06-17,Identity review,Document mismatch,21,0,Mobile
+S00163,E001999,2026-06-27,Identity review,Document mismatch,19,1,Branch
+S00164,E002005,2026-04-03,Fund account,Session timeout,61,0,Mobile
+S00165,E002013,2026-04-11,Apply,Offer ambiguity,45,0,Mobile
+S00166,E002015,2026-04-13,Fund account,Session timeout,59,1,Branch
+S00167,E002019,2026-04-17,Identity review,Document mismatch,15,0,Branch
+S00168,E002029,2026-04-27,Identity review,Document mismatch,13,1,Mobile
+S00169,E002033,2026-05-01,Apply,Offer ambiguity,41,0,Mobile
+S00170,E002037,2026-05-05,Discover offer,Session timeout,69,0,Mobile
+S00171,E002043,2026-05-11,Apply,Offer ambiguity,39,0,Branch
+S00172,E002045,2026-05-13,Fund account,Session timeout,53,0,Mobile
+S00173,E002049,2026-05-17,Identity review,Document mismatch,9,0,Mobile
+S00174,E002063,2026-05-31,Apply,Offer ambiguity,35,0,Branch
+S00175,E002065,2026-06-02,Fund account,Session timeout,49,0,Mobile
+S00176,E002073,2026-06-10,Apply,Offer ambiguity,33,0,Mobile
+S00177,E002079,2026-06-16,Identity review,Document mismatch,3,0,Branch
+S00178,E002089,2026-06-26,Identity review,Document mismatch,1,1,Mobile
+S00179,E002103,2026-04-10,Apply,Offer ambiguity,27,0,Branch
+S00180,E002129,2026-05-06,Identity review,Document mismatch,65,1,Mobile
+S00181,E002133,2026-05-10,Apply,Offer ambiguity,21,0,Mobile
+S00182,E002143,2026-05-20,Apply,Offer ambiguity,19,0,Branch
+S00183,E002145,2026-05-22,Fund account,Session timeout,33,0,Mobile
+S00184,E002149,2026-05-26,Identity review,Document mismatch,61,1,Mobile
+S00185,E002167,2026-06-13,Discover offer,Session timeout,43,1,Branch
+S00186,E002169,2026-06-15,Identity review,Document mismatch,57,0,Mobile
+S00187,E002177,2026-06-23,Discover offer,Session timeout,41,0,Mobile
+S00188,E002199,2026-04-15,Identity review,Document mismatch,51,0,Branch
+S00189,E002203,2026-04-19,Apply,Offer ambiguity,7,0,Branch
+S00190,E002215,2026-05-01,Fund account,Session timeout,19,0,Branch
+S00191,E002237,2026-05-23,Discover offer,Session timeout,29,0,Mobile
+S00192,E002247,2026-06-02,Discover offer,Session timeout,27,0,Branch
+S00193,E002259,2026-06-14,Identity review,Document mismatch,39,0,Branch
+S00194,E002263,2026-06-18,Apply,Offer ambiguity,67,0,Branch
+S00195,E002269,2026-06-24,Identity review,Document mismatch,37,1,Mobile
+S00196,E002289,2026-04-14,Identity review,Document mismatch,33,0,Mobile
+S00197,E002295,2026-04-20,Fund account,Session timeout,3,0,Branch
+S00198,E002299,2026-04-24,Identity review,Document mismatch,31,1,Branch
+S00199,E002309,2026-05-04,Identity review,Document mismatch,29,0,Mobile
+S00200,E002319,2026-05-14,Identity review,Document mismatch,27,1,Branch
+S00201,E002325,2026-05-20,Fund account,Session timeout,69,0,Mobile
+S00202,E002339,2026-06-03,Identity review,Document mismatch,23,0,Branch
+S00203,E002353,2026-06-17,Apply,Offer ambiguity,49,0,Mobile
+S00204,E002393,2026-04-27,Apply,Offer ambiguity,41,0,Mobile
+S00205,E002407,2026-05-11,Discover offer,Session timeout,67,0,Branch
+S00206,E002419,2026-05-23,Identity review,Document mismatch,7,1,Branch
+S00207,E002423,2026-05-27,Apply,Offer ambiguity,35,0,Branch
+S00208,E002433,2026-06-06,Apply,Offer ambiguity,33,1,Mobile
+S00209,E002437,2026-06-10,Discover offer,Session timeout,61,0,Mobile
+S00210,E002443,2026-06-16,Apply,Offer ambiguity,31,0,Branch
+S00211,E002445,2026-06-18,Fund account,Session timeout,45,0,Mobile
+S00212,E002463,2026-04-06,Apply,Offer ambiguity,27,0,Branch
+S00213,E002467,2026-04-10,Discover offer,Session timeout,55,0,Branch
+S00214,E002469,2026-04-12,Identity review,Document mismatch,69,0,Mobile
+S00215,E002473,2026-04-16,Apply,Offer ambiguity,25,0,Mobile
+S00216,E002503,2026-05-16,Apply,Offer ambiguity,19,0,Branch
+S00217,E002513,2026-05-26,Apply,Offer ambiguity,17,0,Mobile
+S00218,E002519,2026-06-01,Identity review,Document mismatch,59,0,Branch
+S00219,E002527,2026-06-09,Discover offer,Session timeout,43,0,Branch
+S00220,E002539,2026-06-21,Identity review,Document mismatch,55,1,Branch
+S00221,E002543,2026-06-25,Apply,Offer ambiguity,11,0,Branch
+S00222,E002553,2026-04-05,Apply,Offer ambiguity,9,0,Mobile
+S00223,E002573,2026-04-25,Apply,Offer ambiguity,5,0,Mobile
+S00224,E002579,2026-05-01,Identity review,Document mismatch,47,0,Branch
+S00225,E002589,2026-05-11,Identity review,Document mismatch,45,0,Mobile
+S00226,E002613,2026-06-04,Apply,Offer ambiguity,69,0,Mobile
+S00227,E002631,2026-06-22,Authenticate,Session timeout,51,0,Branch
+S00228,E002639,2026-06-30,Identity review,Document mismatch,35,0,Branch
+S00229,E002647,2026-04-08,Discover offer,Session timeout,19,0,Branch
+S00230,E002657,2026-04-18,Discover offer,Session timeout,17,0,Mobile
+S00231,E002669,2026-04-30,Identity review,Document mismatch,29,0,Mobile
+S00232,E002683,2026-05-14,Apply,Offer ambiguity,55,0,Branch
+S00233,E002689,2026-05-20,Identity review,Document mismatch,25,1,Mobile
+S00234,E002695,2026-05-26,Fund account,Session timeout,67,0,Branch
+S00235,E002699,2026-05-30,Identity review,Document mismatch,23,1,Branch
+S00236,E002705,2026-06-05,Fund account,Session timeout,65,0,Mobile
+S00237,E002715,2026-06-15,Fund account,Session timeout,63,0,Branch
+S00238,E002727,2026-06-27,Discover offer,Session timeout,3,0,Branch
+S00239,E002739,2026-04-09,Identity review,Document mismatch,15,0,Branch
+S00240,E002743,2026-04-13,Apply,Offer ambiguity,43,0,Branch
+S00241,E002753,2026-04-23,Apply,Offer ambiguity,41,0,Mobile
+S00242,E002769,2026-05-09,Identity review,Document mismatch,9,0,Mobile
+S00243,E002775,2026-05-15,Fund account,Session timeout,51,1,Branch
+S00244,E002799,2026-06-08,Identity review,Document mismatch,3,0,Branch
+S00245,E002813,2026-06-22,Apply,Offer ambiguity,29,1,Mobile
+S00246,E002815,2026-06-24,Fund account,Session timeout,43,0,Branch
+S00247,E002827,2026-04-06,Discover offer,Session timeout,55,0,Branch
+S00248,E002833,2026-04-12,Apply,Offer ambiguity,25,0,Mobile
+S00249,E002885,2026-06-03,Fund account,Session timeout,29,0,Mobile
+S00250,E002889,2026-06-07,Identity review,Document mismatch,57,1,Mobile
+S00251,E002917,2026-04-05,Discover offer,Session timeout,37,0,Mobile
+S00252,E002923,2026-04-11,Apply,Offer ambiguity,7,0,Branch
+S00253,E002927,2026-04-15,Discover offer,Session timeout,35,1,Branch
+S00254,E002929,2026-04-17,Identity review,Document mismatch,49,1,Mobile
+S00255,E002955,2026-05-13,Fund account,Session timeout,15,0,Branch
+S00256,E002957,2026-05-15,Discover offer,Session timeout,29,0,Mobile
+S00257,E002969,2026-05-27,Identity review,Document mismatch,41,0,Mobile
+S00258,E002977,2026-06-04,Discover offer,Session timeout,25,0,Mobile
+S00259,E002983,2026-06-10,Apply,Offer ambiguity,67,0,Branch
+S00260,E002995,2026-06-22,Fund account,Session timeout,7,0,Branch
+S00261,E002999,2026-06-26,Identity review,Document mismatch,35,0,Branch
+S00262,E003009,2026-04-06,Identity review,Document mismatch,33,0,Mobile
+S00263,E003019,2026-04-16,Identity review,Document mismatch,31,1,Branch
+S00264,E003027,2026-04-24,Discover offer,Session timeout,15,0,Branch
+S00265,E003029,2026-04-26,Identity review,Document mismatch,29,0,Mobile
+S00266,E003035,2026-05-02,Fund account,Session timeout,71,0,Branch
+S00267,E003055,2026-05-22,Fund account,Session timeout,67,0,Branch
+S00268,E003063,2026-05-30,Apply,Offer ambiguity,51,0,Branch
+S00269,E003065,2026-06-01,Fund account,Session timeout,65,0,Mobile
+S00270,E003087,2026-06-23,Discover offer,Session timeout,3,0,Branch
+S00271,E003103,2026-04-09,Apply,Offer ambiguity,43,0,Branch
+S00272,E003109,2026-04-15,Identity review,Document mismatch,13,1,Mobile
+S00273,E003115,2026-04-21,Fund account,Session timeout,55,0,Branch
+S00274,E003123,2026-04-29,Apply,Offer ambiguity,39,0,Branch
+S00275,E003125,2026-05-01,Fund account,Session timeout,53,0,Mobile
+S00276,E003129,2026-05-05,Identity review,Document mismatch,9,0,Mobile
+S00277,E003139,2026-05-15,Identity review,Document mismatch,7,1,Branch
+S00278,E003145,2026-05-21,Fund account,Session timeout,49,0,Mobile
+S00279,E003169,2026-06-14,Identity review,Document mismatch,1,1,Mobile
+S00280,E003213,2026-04-28,Apply,Offer ambiguity,21,0,Mobile
+S00281,E003263,2026-06-17,Apply,Offer ambiguity,11,0,Branch
+S00282,E003265,2026-06-19,Fund account,Session timeout,25,0,Mobile
+S00283,E003289,2026-04-13,Identity review,Document mismatch,49,1,Mobile
+S00284,E003299,2026-04-23,Identity review,Document mismatch,47,0,Branch
+S00285,E003301,2026-04-25,Authenticate,Session timeout,61,0,Mobile
+S00286,E003329,2026-05-23,Identity review,Document mismatch,41,0,Mobile
+S00287,E003333,2026-05-27,Apply,Offer ambiguity,69,0,Mobile
+S00288,E003345,2026-06-08,Fund account,Session timeout,9,1,Mobile
+S00289,E003381,2026-04-14,Authenticate,Session timeout,45,0,Mobile
+S00290,E003383,2026-04-16,Apply,Offer ambiguity,59,1,Branch
+S00291,E003393,2026-04-26,Apply,Offer ambiguity,57,0,Mobile
+S00292,E003395,2026-04-28,Fund account,Session timeout,71,0,Branch
+S00293,E003423,2026-05-26,Apply,Offer ambiguity,51,0,Branch
+S00294,E003433,2026-06-05,Apply,Offer ambiguity,49,0,Mobile
+S00295,E003439,2026-06-11,Identity review,Document mismatch,19,1,Branch
+S00296,E003445,2026-06-17,Fund account,Session timeout,61,0,Mobile
+S00297,E003473,2026-04-15,Apply,Offer ambiguity,41,0,Mobile
+S00298,E003499,2026-05-11,Identity review,Document mismatch,7,1,Branch
+S00299,E003509,2026-05-21,Identity review,Document mismatch,5,0,Mobile
+S00300,E003513,2026-05-25,Apply,Offer ambiguity,33,0,Mobile
+S00301,E003517,2026-05-29,Discover offer,Session timeout,61,0,Mobile
+S00302,E003529,2026-06-10,Identity review,Document mismatch,1,1,Mobile
+S00303,E003533,2026-06-14,Apply,Offer ambiguity,29,0,Mobile
+S00304,E003539,2026-06-20,Identity review,Document mismatch,71,0,Branch
+S00305,E003549,2026-06-30,Identity review,Document mismatch,69,0,Mobile
+S00306,E003577,2026-04-28,Discover offer,Session timeout,49,0,Mobile
+S00307,E003589,2026-05-10,Identity review,Document mismatch,61,1,Mobile
+S00308,E003595,2026-05-16,Fund account,Session timeout,31,0,Branch
+S00309,E003603,2026-05-24,Apply,Offer ambiguity,15,0,Branch
+S00310,E003619,2026-06-09,Identity review,Document mismatch,55,1,Branch
+S00311,E003679,2026-05-09,Identity review,Document mismatch,43,1,Branch
+S00312,E003683,2026-05-13,Apply,Offer ambiguity,71,0,Branch
+S00313,E003699,2026-05-29,Identity review,Document mismatch,39,0,Branch
+S00314,E003703,2026-06-02,Apply,Offer ambiguity,67,0,Branch
+S00315,E003707,2026-06-06,Discover offer,Session timeout,23,0,Branch
+S00316,E003709,2026-06-08,Identity review,Document mismatch,37,1,Mobile
+S00317,E003713,2026-06-12,Apply,Offer ambiguity,65,0,Mobile
+S00318,E003719,2026-06-18,Identity review,Document mismatch,35,0,Branch
+S00319,E003733,2026-04-02,Apply,Offer ambiguity,61,0,Mobile
+S00320,E003743,2026-04-12,Apply,Offer ambiguity,59,0,Branch
+S00321,E003757,2026-04-26,Discover offer,Session timeout,13,0,Mobile
+S00322,E003763,2026-05-02,Apply,Offer ambiguity,55,1,Branch
+S00323,E003765,2026-05-04,Fund account,Session timeout,69,0,Mobile
+S00324,E003781,2026-05-20,Authenticate,Session timeout,37,0,Mobile
+S00325,E003783,2026-05-22,Apply,Offer ambiguity,51,0,Branch
+S00326,E003819,2026-06-27,Identity review,Document mismatch,15,0,Branch
+S00327,E003835,2026-04-13,Fund account,Session timeout,55,0,Branch
+S00328,E003839,2026-04-17,Identity review,Document mismatch,11,1,Branch
+S00329,E003843,2026-04-21,Apply,Offer ambiguity,39,0,Branch
+S00330,E003855,2026-05-03,Fund account,Session timeout,51,0,Branch
+S00331,E003877,2026-05-25,Discover offer,Session timeout,61,1,Mobile
+S00332,E003879,2026-05-27,Identity review,Document mismatch,3,0,Branch
+S00333,E003909,2026-06-26,Identity review,Document mismatch,69,0,Mobile
+S00334,E003913,2026-06-30,Apply,Offer ambiguity,25,0,Mobile
+S00335,E003925,2026-04-12,Fund account,Session timeout,37,0,Mobile
+S00336,E003939,2026-04-26,Identity review,Document mismatch,63,0,Branch
+S00337,E003943,2026-04-30,Apply,Offer ambiguity,19,0,Branch
+S00338,E003973,2026-05-30,Apply,Offer ambiguity,13,0,Mobile
+S00339,E003979,2026-06-05,Identity review,Document mismatch,55,1,Branch
+S00340,E003989,2026-06-15,Identity review,Document mismatch,53,0,Mobile

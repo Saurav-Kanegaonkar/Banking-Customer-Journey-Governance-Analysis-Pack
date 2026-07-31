@@ -1,0 +1,6 @@
+journey_stage,events,completed,completion_rate_pct,escalated_cases
+Authenticate,800,781,97.6,0
+Discover offer,800,719,89.9,4
+Apply,800,606,75.8,5
+Identity review,800,555,69.4,51
+Fund account,800,673,84.1,7
